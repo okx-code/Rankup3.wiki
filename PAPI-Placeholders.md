@@ -17,4 +17,4 @@ Note that to use these placeholders in FeatherBoard you must use {placeholderapi
 * `%rankup_requirement_<requirement>[_<left/percent_left/percent_done>]` the \<requirement> to /rankup.
 * `%rankup_rank_requirement_<rank>_<requirement>[_<left/percent_left/percent_done>]` the \<requirement> to /rankup from **<rank>**.
 * `%rankup_rank_money_<rank>%` the money requirement to rankup from **<rank>**. This is formatted.
-* `%rankup_rank_money_<rank>_left%` for percent_left and percent_done, use `%rankup_rank_requirement_<rank>_percent_[done/left]`.
+* `%rankup_rank_money_<rank>_left%` for percent_left and percent_done, use `%rankup_rank_requirement_<rank>_money_percent_[done/left]`.
