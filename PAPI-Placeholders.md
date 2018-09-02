@@ -1,0 +1,19 @@
+Note that to use these placeholders in FeatherBoard you must use {placeholderapi_placeholder} instead of %placeholder%.
+
+* **%rankup_current_rank%** the group name for the /rankup rank a player is in
+* **%rankup_current_rank_name%** like above, but uses the configuration section name instead
+* **%rankup_current_rank_money%** the cost to rank up to the current rank.
+* **%rankup_current_rank_money_formatted%**
+* **%rankup_next_rank%**
+* **%rankup_next_rank_name%**
+* **%rankup_money%** the cost for a player to /rankup.
+* **%rankup_money_formatted%**
+* **%rankup_money_left%**
+* **%rankup_money_left_formatted%**
+* **%rankup_percent_left%** these percentages are for the money requirement only.
+* **%rankup_percent_left_formatted%**
+* **%rankup_percent_done_formatted%**
+* **%rankup_percent_done_formatted%**
+* **%rankup_requirement_<requirement>[_<left/percent_left/percent_done]** the <requirement> to /rankup.
+* **%rankup_rank_requirement_<rank>_<requirement>[_<left/percent_left/percent_done]** the <requirement> to /rankup from **<rank>**.
+* **%rankup_rank_money%** the money requirement to rankup from **<rank>**.
