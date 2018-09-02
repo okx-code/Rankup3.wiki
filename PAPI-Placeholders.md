@@ -6,7 +6,7 @@ Note that to use these placeholders in FeatherBoard you must use {placeholderapi
 * `%rankup_current_rank_money_formatted%`
 * `%rankup_next_rank%`
 * `%rankup_next_rank_name%`
-* `%rankup_money%` the cost for a player to /rankup.
+* `%rankup_money%` the money requirement for a player to /rankup.
 * `%rankup_money_formatted%`
 * `%rankup_money_left%`
 * `%rankup_money_left_formatted%`
