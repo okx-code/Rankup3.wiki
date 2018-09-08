@@ -2,7 +2,7 @@
 | ---- | ------ | ------------ | -----------
 | `money` | number | yes | The amount of money a player has.
 | `xp-level` | integer | yes | The experience levels a player has.
-| `playtime-minutes` | integer | yes | How long a player has been online, in minutes.
+| `playtime-minutes` | integer | no | How long a player has been online, in minutes.
 | `group` | string | no | Requires a player to be in certain groups, separated by spaces.
 | `permission` | string | no | Requires player to have a certain permission, separated by spaces.
 
