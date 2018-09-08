@@ -4,10 +4,12 @@ Note that to use these placeholders in FeatherBoard you must use {placeholderapi
 | ----------- | -----------
 | `%rankup_current_rank%` | the group name for the /rankup rank a player is in
 | `%rankup_current_rank_name%` | like above, but uses the configuration section name instead
-| `%rankup_current_rank_money%` | the cost to rank up to the current rank.
-| `%rankup_current_rank_money_formatted%` |
 | `%rankup_next_rank%` |
 | `%rankup_next_rank_name%` |
+| `%rankup_current_prestige%` |
+| `%rankup_current_prestige_name%` |
+| `%rankup_next_prestige%` |
+| `%rankup_next_prestige_name%` |
 | `%rankup_money%` | the money requirement for a player to /rankup.
 | `%rankup_money_formatted%` |
 | `%rankup_money_left%` |
