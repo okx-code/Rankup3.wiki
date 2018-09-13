@@ -12,6 +12,8 @@ Note that to use these placeholders in FeatherBoard you must use {placeholderapi
 | `%rankup_next_prestige_name%` |
 | `%rankup_money%` | the money requirement for a player to /rankup.
 | `%rankup_money_formatted%` |
+| `%rankup_prestige_money%` |
+| `%rankup_prestige_money_formatted%` |
 | `%rankup_money_left%` |
 | `%rankup_money_left_formatted%` |
 | `%rankup_percent_left%` | these percentages are for the money requirement only.
