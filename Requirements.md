@@ -5,7 +5,7 @@
 | `playtime-minutes` | integer | no | How long a player has been online, in minutes.
 | `group` | string | no | Requires a player to be in certain groups, separated by spaces.
 | `permission` | string | no | Requires player to have certain permissions, separated by spaces.
-| `placeholder` | `%placeholder% <operation> string` | no | Operation can be any of: `=`, `<`, `>`, `<=`, `>=`. Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first.
+| `placeholder` | string | no | Format is: `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=`. Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first.
 | `mcmmo-<skill>` | integer | no | Requires a player to have a certain level in an McMMO skill.
 | `mcmmo-power-level` | integer | no | Requires a player to have a certain power level in McMMO.
 
