@@ -7,5 +7,6 @@
 | `permission` | string | no | Requires player to have certain permissions, separated by spaces.
 | `placeholder` | `%placeholder% <operation> string` | no | Operation can be any of: `=`, `<`, `>`, `<=`, `>=`. Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first.
 | `mcmmo-<skill>` | integer | no | Requires a player to have a certain level in an McMMO skill.
+| `mcmmo-power-level` | integer | no | Requires a player to have a certain power level in McMMO.
 
 <sup><a id="ref_1" href="#ref_1">1</a></sup>deductible requirements do something when a player ranks up/prestiges and also support amount left, percent done and percent needed placeholders. Some non-deductible requirements also support these placeholders (such as `playtime-minutes`)
