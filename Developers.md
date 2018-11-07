@@ -11,6 +11,8 @@ If you would like to register your own requirements or operations through Rankup
 
 When it is called, you can use `RankupRegisterEvent#addRequirement` and `RankupRegisterEvent#addOperation` to register requirements and operations.
 
+Please note that this event can be called multiple times, such as when `/pru reload` is run. 
+
 ### Creating requirements
 
 Rankup employs the prototype pattern for requirements. One instance is created, and it is cloned for each rank that has said requirement. Therefore, you must provide functionality for this.
