@@ -13,3 +13,7 @@ No, the plugin does this for you.
 ### When I /rankup, my rank doesn't change?
 
 If you're using GroupManager, this is a known issue. Stop using a plugin last updated for 1.7.
+
+### My first rankup works but my second doesn't?
+
+If you're using LuckPerms, make sure your rank names are in lowercase.
