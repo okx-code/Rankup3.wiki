@@ -2,7 +2,7 @@
 | ---- | ------ | ------------ | -----------
 | `money` | number | yes | The amount of money a player has.
 | `xp-level` | integer | yes | The experience levels a player has.
-| `playtime-minutes` | integer | no | How long a player has been online, in minutes.
+| `playtime-minutes` | integer | no | How long a player has been online, in minutes (uses the Minecraft statistic).
 | `group` | string | no | Requires a player to be in certain groups, separated by spaces.
 | `permission` | string | no | Requires player to have certain permissions, separated by spaces.
 | `placeholder` | string | no | Format is: `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=`. Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first.
