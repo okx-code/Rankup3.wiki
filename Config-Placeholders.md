@@ -1,3 +1,5 @@
+Where config placeholders can be used, all PlaceholderAPI placeholders can be used too.
+
 | Placeholder | Description
 | ----------- | -----------
 | `{PLAYER}`  | The player name.
