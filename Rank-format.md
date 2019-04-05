@@ -1,4 +1,4 @@
-This is the format ranks should be in rankups.yml
+This is the format ranks should be in rankups.yml (version 3.5-beta).
 
      # at the very top is the name of the configuration section
      # this is used as the "next" rank for the rank just before this one, if any 
@@ -10,8 +10,8 @@ This is the format ranks should be in rankups.yml
        next: 'b' 
        # see https://github.com/okx-code/Rankup3/wiki/Requirements
        requirements:
-         world: 'world'
-         money: 2
+         - 'world world'
+         - 'money 2'
        # optional, defaults to "all", which requires all requires to match    
        operation: all
        # custom messages
@@ -25,4 +25,4 @@ Bare necessity with a money requirement, no comments:
       rank: 'a'
       next: 'b'
       requirements:
-        money: 0
+        - 'money 0'
