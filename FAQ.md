@@ -16,4 +16,12 @@ If you're using GroupManager, this is a known issue. Stop using a plugin last up
 
 ### My first rankup works but my second doesn't?
 
-If you're using LuckPerms, make sure your rank names are in lowercase.
+If you're using LuckPerms, make sure your rank names are in lowercase. 
+
+### What Rankup version do I need for Minecraft version 1.13/1.12/1.11/1.10/1.9/1.8/1.7?
+
+The latest Rankup version supports all Minecraft versions.
+
+### I'm getting a PlaceholderAPI error:
+`Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
+Either install PlaceholderAPI or use the latest beta version (downloadable on Discord, #pre-releases)
