@@ -2,14 +2,10 @@ Note that to use these placeholders in FeatherBoard (or likewise plugins using M
 
 | Placeholder | Description
 | ----------- | -----------
-| `%rankup_current_rank%` | the group name for the /rankup rank a player is in
-| `%rankup_current_rank_name%` | like above, but uses the configuration section name instead
+| `%rankup_current_rank%` | the name for the /rankup rank a player is in
 | `%rankup_next_rank%` |
-| `%rankup_next_rank_name%` |
 | `%rankup_current_prestige%` |
-| `%rankup_current_prestige_name%` |
 | `%rankup_next_prestige%` |
-| `%rankup_next_prestige_name%` |
 | `%rankup_money%` | the money requirement for a player to /rankup.
 | `%rankup_money_formatted%` |
 | `%rankup_prestige_money%` |
