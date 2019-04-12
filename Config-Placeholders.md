@@ -12,7 +12,7 @@ Where config placeholders can be used, all PlaceholderAPI placeholders can be us
 | `{MONEY}` | The money requirement of the rankup or prestige.
 | `{MONEY_NEEDED}` | The amount more money a player needs to rankup or prestige.
 | `{AMOUNT <requirement>}` | The requirement a player needs to rankup or prestige.
-| `{AMOUNT_NEEDED <requirement>}` | Not guaranteed to work with all requirements. See the requirements page.
+| `{AMOUNT_NEEDED <requirement>}` |
 | `{PERCENT_DONE <requirement>}` |
 | `{PERCENT_LEFT <requirement>}` |
 | `{SECONDS_LEFT}` | The amount of seconds left on a rankup/prestige cooldown.
