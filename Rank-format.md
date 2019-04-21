@@ -12,8 +12,8 @@ This is the format ranks should be in rankups.yml (version 3.5-beta).
        requirements:
          - 'world world'
          - 'money 2'
-       # optional, defaults to "all", which requires all requires to match    
-       operation: all
+       commands:
+         - 'give {PLAYER} diamond 1'
        # custom messages
        # copy the path from messages.yml
        rankup:
