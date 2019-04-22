@@ -24,4 +24,7 @@ The latest Rankup version supports all Minecraft versions.
 
 ### I'm getting a PlaceholderAPI error:
 `Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
-Either install PlaceholderAPI or use the latest beta version (downloadable on Discord, #pre-releases)
+Either install PlaceholderAPI or use version 3.5 or newer
+
+### Can I have a GUI for /ranks or /prestiges?
+That is not currently possible with Rankup.
