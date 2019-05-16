@@ -45,21 +45,4 @@ You may also implement `double Requirement#getRemaining(Player)` which, by defau
 
 There is also an additional class, [`sh.okx.rankup.requirements.DeductibleRequirement`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/requirements/DeductibleRequirement.java), which can do something with a player when they successfully /rankup using that requirement.
 
-### Creating operations
-
-Operations are instantiated **once** and the same instance can be used multiple times as operations do not have state. The interface for this is [`sh.okx.rankup.requirements.Operation`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/requirements/Operation.java), which requires the implementation of a single method: `boolean check(List<Boolean>)`. The booleans are the results of whether certain requirements succeeded. 
-
-You may also use [`sh.okx.rankup.requirements.ReducerOperation`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/requirements/ReducerOperation.java), which reduces said booleans and requires you to implement `boolean check(boolean, boolean)` instead.
-
-Operations can be very simple. For example, the default operation `all` is implemented like so:
-
-```java
-public class AllOperation extends ReducerOperation {
-  @Override
-  public boolean check(boolean a, boolean b) {
-    return a && b;
-  }
-}
-```
-
 If you need any help, please, contact me on [Rankup's Discord server](https://discord.gg/H4Wqu4D).
