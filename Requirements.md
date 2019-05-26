@@ -1,4 +1,8 @@
-Some requirements can be used multiple times (for example: block-break, group, permission).
+## Notes
+
+Deductible requirements do 
+
+## List
 
 | Name | Format | Sub-requirement?<sup><a href="#ref_1">1</a></sup> | Deductible?<sup><a href="#ref_2">2</a></sup> | Description
 | ---- | ------ | ---------------- | ---------------------------------------------| -----------
@@ -21,4 +25,4 @@ Some requirements can be used multiple times (for example: block-break, group, p
 
 <sup><a id="ref2" href="#ref_2">2</a></sup>deductible requirements do something when a player ranks up/prestiges and also support amount left, percent done and percent needed placeholders. Some non-deductible requirements also support these placeholders (such as `playtime-minutes`)
 
-<sup><a id="ref_3" href="#ref_3">3</a></sup>not released on SpigotMC yet. Pre-release builds can be downloaded on [Jenkins](https://ci.okx.sh/job/Rankup3/) or on the [Discord server](https://discord.gg/maB4382).
+<!-- <sup><a id="ref_3" href="#ref_3">3</a></sup>not released on SpigotMC yet. Pre-release builds can be downloaded on [Jenkins](https://ci.okx.sh/job/Rankup3/) or on the [Discord server](https://discord.gg/maB4382). -->
