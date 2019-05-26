@@ -1,6 +1,8 @@
 ## Notes
 
-Deductible requirements do 
+Deductible requirements perform an action when a player ranks up, such as taking away XP or money.
+
+Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>` as opposed to `<requirement> <amount>` in the requirements list in the configuration file. In placeholders, sub-requirements are `<requirement>#<sub-requirement>`. For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone} stone left to break.`, or, in PlaceholderAPI, `%rankup_requirement_block-break#stone`
 
 ## List
 
@@ -20,9 +22,5 @@ Deductible requirements do
 | `advancedachievements-achievement` | string | no | no | Certain advanced achievements, separated by spaces.
 | `advancedachievements-total` | string | no | no | The total number of advanced achievements a player has.
 | `votingplugin-votes` | int | no | no | The amount of votes a player has, counted by VotingPlugin.
-
-<sup><a id="ref_1" href="#ref_1">1</a></sup>sub-requirements are in the format `- 'requirement sub-requirement value'` as opposed to `- 'requirement value'`. An example would be `- 'mob-kills skeleton 2'` for killing two skeletons. In placeholders they would look like `%rankup_requirement_mop-kills#skeleton%` or `{AMOUNT mob-kills#skeleton}`.
-
-<sup><a id="ref2" href="#ref_2">2</a></sup>deductible requirements do something when a player ranks up/prestiges and also support amount left, percent done and percent needed placeholders. Some non-deductible requirements also support these placeholders (such as `playtime-minutes`)
 
 <!-- <sup><a id="ref_3" href="#ref_3">3</a></sup>not released on SpigotMC yet. Pre-release builds can be downloaded on [Jenkins](https://ci.okx.sh/job/Rankup3/) or on the [Discord server](https://discord.gg/maB4382). -->
