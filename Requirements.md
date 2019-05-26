@@ -22,5 +22,11 @@ Requirements that support sub-requirements are used in the format `<requirement>
 | `advancedachievements-achievement` | string | no | no | At least one of certain advanced achievements, separated by spaces. | `advancedachievements-achievement own_shop start_town`
 | `advancedachievements-total` | string | no | no | The total number of advanced achievements a player has. | `advancedachievements-total 20`
 | `votingplugin-votes` | int | no | no | The amount of votes a player has, counted by VotingPlugin. |  `votingplugin-votes 10`
+| `item` | int | yes | yes | The amount of items a player has | `item diamond 64`
+| `use-item` | int | yes | no | The amount of times a player has used an item. | `use-item diamond_sword 200`
+| `block-break` | int | yes | no | The amount of times a player has broken a block | `block-break stone 1000`
+| `craft-item` | int | yes | no | The amount of times a player has crafted an item | `craft-item stone_bricks 256`
+| `total-mob-kills` | int | no | no | The total amount of mob kills a player has | `total-mob-kills 500`
+
 
 <!-- <sup><a id="ref_3" href="#ref_3">3</a></sup>not released on SpigotMC yet. Pre-release builds can be downloaded on [Jenkins](https://ci.okx.sh/job/Rankup3/) or on the [Discord server](https://discord.gg/maB4382). -->
