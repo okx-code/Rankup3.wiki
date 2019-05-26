@@ -9,7 +9,7 @@ JavaPlugin.getPlugin(sh.okx.rankup.Rankup.class)
 
 If you would like to register your own requirements or operations through Rankup, listen to the event [`sh.okx.event.RankupRegisterEvent`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/RankupRegisterEvent.java).
 
-When it is called, you can use `RankupRegisterEvent#addRequirement` and `RankupRegisterEvent#addOperation` to register requirements and operations.
+When it is called, you can use `RankupRegisterEvent#addRequirement` to register requirements.
 
 Please note that this event can be called multiple times, such as when `/pru reload` is run. 
 
