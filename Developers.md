@@ -41,8 +41,8 @@ public class GamemodeRequirement extends Requirement {
 }
 ```
 
-You may also implement `double Requirement#getRemaining(Player)` which, by default, returns `getValueDouble()` but is implemented  for requirements where you may have a certain progress through (ie, a monetary requirement). This is used for placeholders only.
+If your requirement is not a true or false value and is instead a progessive number (ie money) you can extend [`sh.okx.rankup.requirements.ProgessiveRequirement`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/requirements/ProgressiveRequirement.java) and the method `double Requirement#getProgess(Player)`. From there you can just return the number (ie a player's money).
 
-There is also an additional class, [`sh.okx.rankup.requirements.DeductibleRequirement`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/requirements/DeductibleRequirement.java), which can do something with a player when they successfully /rankup using that requirement.
+If you would like to do something once a player ranks up with a rank using your requirement, you may implement  [`sh.okx.rankup.requirements.DeductibleRequirement`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/requirements/DeductibleRequirement.java). This extends the `ProgressiveRequirement` class.
 
 If you need any help, please, contact me on [Rankup's Discord server](https://discord.gg/H4Wqu4D).
