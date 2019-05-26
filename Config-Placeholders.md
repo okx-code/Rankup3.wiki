@@ -12,6 +12,7 @@ Where config placeholders can be used, all PlaceholderAPI placeholders can be us
 | `{MONEY}` | The money requirement of the rankup or prestige.
 | `{MONEY_NEEDED}` | The amount more money a player needs to rankup or prestige.
 | `{AMOUNT <requirement>}` | The total amount of a requirement a player needs to rankup or prestige.
+| `{AMOUNT_DONE <requirement>}` | The amount of a requirement a player has fulfilled.
 | `{AMOUNT_NEEDED <requirement>}` | The amount of the requirement a player has left.
 | `{PERCENT_DONE <requirement>}` |
 | `{PERCENT_LEFT <requirement>}` |
