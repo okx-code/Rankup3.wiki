@@ -1,12 +1,13 @@
-This is the format ranks should be in rankups.yml (version 3.5-beta).
+Ranks have 3 basic options: The rank name, the next rank and the rank's requirements. It may also include commands or custom messages. Commands and custom messages support [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders.
+
+The requirements are a list of strings with each element looking like `<requirement> [sub-requirement] <amount>`. Commands do not require a preceding `/` and are also a list.
 
      # at the very top is the name of the configuration section
-     # this is used as the "next" rank for the rank just before this one, if any 
+     # this name doesn't matter, as long as it's unique
      a:
        # the name of the rank in your permissions system
        rank: 'a'
-       # the name of the configuration section of the next rank
-       # NOT the name of the rank (however, they can be the same)
+       # the name of the next rank
        next: 'b' 
        # see https://github.com/okx-code/Rankup3/wiki/Requirements
        requirements:
