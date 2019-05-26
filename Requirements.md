@@ -14,7 +14,7 @@ Requirements that support sub-requirements are used in the format `<requirement>
 | `group` | string | no | no | Requires a player to be in at least one of a list of groups, separated by spaces. | `group vip mvp`
 | `permission` | string | no | no | Requires player to have at least one of a list of permissions, separated by spaces. | `permission permission.one permission.two`
 | `world` | string | no | no | Requires a player to be in any of the worlds listed, separated by spaces. | `world my_world_nether my_world_the_end`
-| `placeholder` | string | no | no | Format is: `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=`. | Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first. | `placeholder %server_tps% > 19`
+| `placeholder` |  `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=` | no | no | Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first. | `placeholder %server_tps% > 19`
 | `player-kills` | string | no | no | Players killed. Uses the Minecraft statistic. | `player-kills 15`
 | `mob-kills` | string | yes | no | Mobs of a certain type killed. Uses the Minecraft statistic. | `mob-kills skeleton 100`
 | `mcmmo` | integer | yes | no | Requires a player to have a certain level in an McMMO skill. | `mcmmo archery 1000`
