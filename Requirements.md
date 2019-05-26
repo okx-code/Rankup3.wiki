@@ -6,7 +6,9 @@ Requirements that support sub-requirements are used in the format `<requirement>
 
 ## List
 
-| Name | Format | Sub-requirement | Deductible | Description | Example
+S means "supports sub-requirements?". D means "is deductible?".
+
+| Name | Format | S | D| Description | Example
 | ---- | ------ | ---------------- | --------- | ----------- | -------
 | `money` | number | no | yes | The amount of money a player has. | `money 1000`
 | `xp-level` | integer | no | yes | The experience levels a player has. | `xp-level 30`
