@@ -23,4 +23,4 @@ The latest Rankup version supports all Minecraft versions.
 Either install PlaceholderAPI or use Rankup 3.5 or newer
 
 #### Can I have a GUI for /ranks or /prestiges?
-That is not currently possible with Rankup.
+That is not possible with Rankup.
