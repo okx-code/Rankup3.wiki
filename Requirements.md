@@ -2,7 +2,7 @@
 
 Deductible requirements perform an action when a player ranks up, such as taking away XP or money.
 
-Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>` as opposed to `<requirement> <amount>` in the requirements list in the configuration file. In placeholders, sub-requirements are `<requirement>#<sub-requirement>`. For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone} stone left to break.`, or, in PlaceholderAPI, `%rankup_requirement_block-break#stone`
+Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>` as opposed to `<requirement> <amount>` in the requirements list in the configuration file. In placeholders, sub-requirements are `<requirement>#<sub-requirement>`. For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone} stone left to break.`, or, in PlaceholderAPI, `%rankup_requirement_block-break#stone%`
 
 ## List
 
