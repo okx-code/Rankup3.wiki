@@ -1,30 +1,26 @@
-### Could you show me an example config?
+#### Could you show me an example config?
 
 [You can see the default config here.](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)
 
-### Does this clear a player's other groups or just change their rankup group?
+#### Does this clear a player's other groups or just change their rankup group?
 
 It just changes their rankup group.
 
-### Do I need to add a command to manually change a player's group?
+#### Do I need to add a command to manually change a player's group?
 
 No, the plugin does this for you.
 
-### When I /rankup, my rank doesn't change?
+#### When I /rankup, my rank doesn't change?
 
 If you're using GroupManager, this is a known issue. Stop using a plugin last updated for 1.7.
 
-### My first rankup works but my second doesn't?
-
-If you're using LuckPerms, make sure your rank names are in lowercase. 
-
-### What Rankup version do I need for Minecraft version 1.13/1.12/1.11/1.10/1.9/1.8/1.7?
+#### What Rankup version do I need for Minecraft version 1.13/1.12/1.11/1.10/1.9/1.8/1.7?
 
 The latest Rankup version supports all Minecraft versions.
 
-### I'm getting a PlaceholderAPI error:
+#### I'm getting a PlaceholderAPI error:
 `Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
 Either install PlaceholderAPI or use Rankup 3.5 or newer
 
-### Can I have a GUI for /ranks or /prestiges?
+#### Can I have a GUI for /ranks or /prestiges?
 That is not currently possible with Rankup.
