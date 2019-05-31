@@ -16,19 +16,19 @@ S means "supports sub-requirements?". D means "is deductible?".
 | `group` | string | no | no | Requires a player to be in at least one of a list of groups, separated by spaces. | `group vip mvp`
 | `permission` | string | no | no | Requires player to have at least one of a list of permissions, separated by spaces. | `permission permission.one permission.two`
 | `world` | string | no | no | Requires a player to be in any of the worlds listed, separated by spaces. | `world my_world_nether my_world_the_end`
-| `placeholder` |  `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=` | no | no | Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first. | `placeholder %server_tps% > 19`
 | `player-kills` | string | no | no | Players killed. Uses the Minecraft statistic. | `player-kills 15`
 | `mob-kills` | string | yes | no | Mobs of a certain type killed. Uses the Minecraft statistic. | `mob-kills skeleton 100`
-| `mcmmo` | integer | yes | no | Requires a player to have a certain level in an McMMO skill. | `mcmmo archery 1000`
-| `mcmmo-power-level` | integer | no | no | Requires a player to have a certain power level in McMMO. | `mcmmo-power-level 500`
-| `advancedachievements-achievement` | string | no | no | At least one of certain advanced achievements, separated by spaces. | `advancedachievements-achievement own_shop start_town`
-| `advancedachievements-total` | string | no | no | The total number of advanced achievements a player has. | `advancedachievements-total 20`
-| `votingplugin-votes` | integer no | no | The amount of votes a player has, counted by VotingPlugin. |  `votingplugin-votes 10`
 | `item` | integer | yes | yes | The amount of items a player has | `item diamond 64`
 | `use-item` | integer | yes | no | The amount of times a player has used an item. | `use-item diamond_sword 200`
 | `block-break` | integer | yes | no | The amount of times a player has broken a block | `block-break stone 1000`
 | `craft-item` | integer | yes | no | The amount of times a player has crafted an item | `craft-item stone_bricks 256`
 | `total-mob-kills` | integer | no | no | The total amount of mob kills a player has | `total-mob-kills 500`
+| `placeholder` |  `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=` | no | no | Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly**. The other operations convert the string and the placeholder to a number first. | `placeholder %server_tps% > 19`
+| `mcmmo` | integer | yes | no | Requires a player to have a certain level in an McMMO skill. | `mcmmo archery 1000`
+| `mcmmo-power-level` | integer | no | no | Requires a player to have a certain power level in McMMO. | `mcmmo-power-level 500`
+| `advancedachievements-achievement` | string | no | no | At least one of certain advanced achievements, separated by spaces. | `advancedachievements-achievement own_shop start_town`
+| `advancedachievements-total` | string | no | no | The total number of advanced achievements a player has. | `advancedachievements-total 20`
+| `votingplugin-votes` | integer no | no | The amount of votes a player has, counted by VotingPlugin. |  `votingplugin-votes 10`
 
 
 <!-- <sup><a id="ref_3" href="#ref_3">3</a></sup>not released on SpigotMC yet. Pre-release builds can be downloaded on [Jenkins](https://ci.okx.sh/job/Rankup3/) or on the [Discord server](https://discord.gg/maB4382). -->
