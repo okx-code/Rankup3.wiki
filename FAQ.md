@@ -28,3 +28,11 @@ That is not possible with Rankup.
 #### How do I have messages multiple lines long?
 
 https://yaml-multiline.info/
+
+tl;dr is
+
+```yaml
+message: |-
+  firstline
+  secondline
+```
