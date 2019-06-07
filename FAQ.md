@@ -24,3 +24,7 @@ Either install PlaceholderAPI or use Rankup 3.5 or newer
 
 #### Can I have a GUI for /ranks or /prestiges?
 That is not possible with Rankup.
+
+#### How do I have messages multiple lines long?
+
+https://yaml-multiline.info/
