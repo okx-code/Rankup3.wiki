@@ -10,7 +10,7 @@ For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-
 
 S means "supports sub-requirements?". D means "is deductible?".
 
-| Name | Format | S | D| Description | Example
+| Name | Format | S | D | Description | Example
 | ---- | ------ | ---------------- | --------- | ----------- | -------
 | `money` | number | no | yes | The amount of money a player has. | `money 1000`
 | `xp-level` | integer | no | yes | The experience levels a player has. | `xp-level 30`
@@ -21,6 +21,7 @@ S means "supports sub-requirements?". D means "is deductible?".
 | `player-kills` | string | no | no | Players killed. Uses the Minecraft statistic. | `player-kills 15`
 | `mob-kills` | string | yes | no | Mobs of a certain type killed. Uses the Minecraft statistic. | `mob-kills skeleton 100`
 | `item` | integer | yes | yes | The amount of items a player has | `item diamond 64`
+| `itemh` | integer | yes | no | As above, but does not take items away | `itemh glass 64`
 | `use-item` | integer | yes | no | The amount of times a player has used an item. | `use-item diamond_sword 200`
 | `block-break` | integer | yes | no | The amount of times a player has broken a block | `block-break stone 1000`
 | `craft-item` | integer | yes | no | The amount of times a player has crafted an item | `craft-item stone_bricks 256`
