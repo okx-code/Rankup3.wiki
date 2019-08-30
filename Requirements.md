@@ -6,7 +6,7 @@ Requirements that support sub-requirements are used in the format `<requirement>
 In placeholders, sub-requirements are `<requirement>#<sub-requirement>`.
 For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone} stone left to break.'`, or, in PlaceholderAPI, `%rankup_requirement_block-break#stone%`
 
-For `placeholder` requirements, use the placeholder itself: `{AMOUNT_DONE %votes%}` for `placeholder %votes% >= 10`
+For `placeholder` requirements, use the placeholder itself: `{AMOUNT_DONE votes}` for `placeholder %votes% >= 10`
 
 ## List
 
