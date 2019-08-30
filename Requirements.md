@@ -17,7 +17,7 @@ S means "supports sub-requirements?". D means "is deductible?".
 | `money` | number | no | yes | The amount of money a player has. | `money 1000`
 | `moneyh` | integer | no | no | As above, but does not take money away.| `moneyh 10000`
 | `xp-level` | integer | no | yes | The experience levels a player has. | `xp-level 30`
-| `xp-levelh` | integer | no | no | As above, but does not take exp away.| `xp-level 50`
+| `xp-levelh` | integer | no | no | As above, but does not take exp away.| `xp-levelh 50`
 | `playtime-minutes` | integer | no | no | How long a player has been online, in minutes (uses the Minecraft statistic). | `playtime-minutes 120`
 | `group` | string | no | no | Requires a player to be in at least one of a list of groups, separated by spaces. | `group vip mvp`
 | `permission` | string | no | no | Requires player to have at least one of a list of permissions, separated by spaces. | `permission permission.one permission.two`
