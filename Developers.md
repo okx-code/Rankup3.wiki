@@ -21,8 +21,8 @@ Here is a simple example requirement for a player to be in a certain gamemode:
 
 ```java
 public class GamemodeRequirement extends Requirement {
-  public GamemodeRequirement(Rankup plugin, String name) {
-    super(plugin, name);
+  public GamemodeRequirement(Rankup plugin) {
+    super(plugin, "gamemode");
   }
 
   private GamemodeRequirement(Requirement clone) {
