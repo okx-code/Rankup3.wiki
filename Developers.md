@@ -25,7 +25,7 @@ public class GamemodeRequirement extends Requirement {
     super(plugin, name);
   }
 
-  protected GamemodeRequirement(Requirement clone) {
+  private GamemodeRequirement(Requirement clone) {
     super(clone);
   }
 
