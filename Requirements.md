@@ -43,6 +43,6 @@ S means "supports sub-requirements?". D means "is deductible?".
 | `towny-king-residents` | integer | no | no | The amount of residents a player's nation has (need to be king). |  `towny-king-residents 10`
 | `towny-king-towns` | integer | no | no | The amount of towns a player's nation has (need to be king). |  `towny-king-towns 10`
 | `tokenmanager-tokens` | integer | no | yes | The amount of tokens from the plugin [TokenManager](https://www.spigotmc.org/resources/tokenmanager.8610/). | `tokenmanager-tokens 10`
-| `tokenmanager-tokensh` | integer | no | no As above, but without deducting tokens | `tokenmanager-tokensh 10`
+| `tokenmanager-tokensh` | integer | no | no | As above, but without deducting tokens | `tokenmanager-tokensh 10`
 
 <!-- <sup><a id="ref_3" href="#ref_3">3</a></sup>not released on SpigotMC yet. Pre-release builds can be downloaded on [Jenkins](https://ci.okx.sh/job/Rankup3/) or on the [Discord server](https://discord.gg/maB4382). -->
