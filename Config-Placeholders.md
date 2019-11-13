@@ -4,9 +4,7 @@ Where config placeholders can be used, all PlaceholderAPI placeholders can be us
 | ----------- | -----------
 | `{PLAYER}`  | The player name.
 | `{OLD_RANK}` | The rank a player is ranking up from.
-| `{OLD_RANK_NAME}` | The name of the configuration section of the rank a player is ranking up from.
 | `{RANK}` | The current rank a player is at, or the rank they are ranking up to.
-| `{RANK_NAME}` | Then name of the configuration section of the above.
 | `{FROM}` | The rank a player is to prestige.
 | `{TO}` | The rank a player will get when they prestige.
 | `{MONEY}` | The money requirement of the rankup or prestige.
