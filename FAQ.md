@@ -12,7 +12,7 @@ No, the plugin does this for you.
 
 #### When I /rankup, my rank doesn't change?
 
-If you're using GroupManager, this is a known issue. Stop using a plugin last updated for 1.7. GroupManager does not support vault correctly.
+If you're using GroupManager, this is a known issue. Stop using a plugin last updated for 1.7. GroupManager does not support Vault correctly.
 
 #### When I /rankup, I don't get any rank?
 
