@@ -4,11 +4,13 @@ Let's make a simple server with one rankup. We will use the permissions plugin [
 
 First, let's remove the example ranks in rankups.yml and replace it with this:
 
-    beginner:
-      rank: beginner
-      next: member
-      requirements:
-      - xp-level 5
+```yaml
+beginner:
+  rank: beginner
+  next: member
+  requirements:
+  - xp-level 5
+```
 
 Let's see what's going on, on a line-by-line basis:
 
@@ -40,13 +42,15 @@ Oh no! Looks like something's broken. We didn't put money anywhere in our config
 
 Actually, it's not broken. This is just the default message when you don't satisfy the requirements. Go into the Rankup configuration folder, then go into `locale`, and open `en.yml`. Right there at the top of the file, you can see the message: `requirements-not-met: "You need {MONEY} money to rankup."`. We could change the message here to something about xp-levels, but what if we wanted to add more ranks that needed money to rankup? Luckily, Rankup is highly configurable and you can change messages on a per-rank basis. Let's go back to rankups.yml.
 
-    beginner:
-      rank: beginner
-      next: member
-      requirements:
-      - xp-level 5
-      rankup:
-        requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
+```yaml
+beginner:
+  rank: beginner
+  next: member
+  requirements:
+  - xp-level 5
+  rankup:
+    requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
+```
 
 We added the custom mesage here, but also a line saying `rankup:`. We need this, because if you look at `locale/en.yml` again, the `rankup` bit is in there too. The path for custom messages for rankups must be the same as in this file.
 
@@ -67,30 +71,32 @@ Hmm, we hover over the emerald block and it says "Confirm. Rankup to member", bu
 
 Go to config.yml and find the `gui.rankup` section. You can see here it has what we saw:
 
-      rankup:
-        material: EMERALD_BLOCK
-        # index can be separated by spaces to show in multiple groups
-        # for example: 0-3 9-12 18-21
-        # you can also just use a single number instead of a range.
-        index: 0-3
-        name: '&a&lConfirm'
-        # lore is optional
-        lore: '&6Rankup to &b{RANK}'
+```yaml
+  rankup:
+    material: EMERALD_BLOCK
+    # index can be separated by spaces to show in multiple groups
+    # for example: 0-3 9-12 18-21
+    # you can also just use a single number instead of a range.
+    index: 0-3
+    name: '&a&lConfirm'
+    # lore is optional
+    lore: '&6Rankup to &b{RANK}'
+```
 
 Let's change the lore to tell players how many xp levels they need.
-
-      rankup:
-        material: EMERALD_BLOCK
-        # index can be separated by spaces to show in multiple groups
-        # for example: 0-3 9-12 18-21
-        # you can also just use a single number instead of a range.
-        index: 0-3
-        name: '&a&lConfirm'
-        # lore is optional
-        lore: |-
-          &6Rankup to &b{RANK}
-          &eCosts {AMOUNT xp-level} xp levels.
-
+```yaml
+  rankup:
+    material: EMERALD_BLOCK
+    # index can be separated by spaces to show in multiple groups
+    # for example: 0-3 9-12 18-21
+    # you can also just use a single number instead of a range.
+    index: 0-3
+    name: '&a&lConfirm'
+    # lore is optional
+    lore: |-
+      &6Rankup to &b{RANK}
+      &eCosts {AMOUNT xp-level} xp levels.
+```
 Save and run `/pru reload`, and try `/rankup` again.
 
 ![Now showing how much it costs](https://i.imgur.com/Fao0ueo.png)
