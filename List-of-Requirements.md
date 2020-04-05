@@ -1,4 +1,19 @@
+# This page is WIP. Requirements are being made into a different format.
+
+### `money`, `moneyh`
+
+The money requirement is the simplest requirement in Rankup. It needs an economy plugin that will work with Vault to work, such as EssentialsEconomy or CraftConomy to work.
+Usage is fairly straightforward:
+
+    money 4000
+This will mean a player has to have 4000 of whatever your unit of currency may be (such as dollars, $4000) to rankup. It will take away that amount of money when a player ranks up.
+
+You may also use the **`moneyh`** requirement. The only difference is that the **`moneyh`** requirement will not take away any money when a player ranks up.
+
 ## Notes
+
+
+
 
 Deductible requirements perform an action when a player ranks up, such as taking away XP or money.
 
