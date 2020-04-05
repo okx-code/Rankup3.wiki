@@ -1,4 +1,4 @@
-This walkthrough will cover the basics of the Rankup plugin. You will setup a rankup, and be given an overview of basic configuration options.
+This example will cover the basics of the Rankup plugin. You will setup a rankup, and be given an overview of basic configuration options.
 
 Let's make a simple server with one rankup. We will use the permissions plugin [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) for this example. Players will start as a beginner and can rankup to member once they have earnt 5 xp levels.
 
