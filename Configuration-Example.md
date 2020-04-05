@@ -103,4 +103,4 @@ Save and run `/pru reload`, and try `/rankup` again.
 
 This is much better!
 
-This just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files or on other pages here on the wiki.
+That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files or on other pages here on the wiki.
