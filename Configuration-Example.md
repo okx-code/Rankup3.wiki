@@ -52,7 +52,7 @@ beginner:
     requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
 ```
 
-We added the custom mesage here, but also a line saying `rankup:`. We need this, because if you look at `locale/en.yml` again, the `rankup` bit is in there too. The path for custom messages for rankups must be the same as in this file.
+We added the custom mesage here, but also a line saying `rankup:`. We need this, because if you look at `locale/en.yml` again, the `rankup:` bit is in there too. The path for custom messages for rankups must be the same as in this file.
 
 Notice that we are using the **AMOUNT_DONE** and **AMOUNT** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders). These show how much progress a player has made towards different requirements.
 
