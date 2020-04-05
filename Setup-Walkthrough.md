@@ -17,7 +17,7 @@ Let's see what's going on, on a line-by-line basis:
 1. `beginner:` This says that this part is a separate rankup. You must include this line at the start of every rank. Rankup doesn't really use the name here, so it doesn't matter what you put as long as it's different for every rank.
 2. `rank: beginner` Players must be in the group called beginner to be able to use this rankup.
 3. `next: member` When a player completes this rankup, we want to put them in the member group.
-4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have many different kinds of requirements.
+4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have [many different kinds of requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).
 5. `- xp-level 5` But the only requirement we want is for a player to have 5 xp levels. If we wanted to let them keep the xp levels when ranking up, we could use `xp-levelh` instead of `xp-level`. `xp-level` will take the xp away once a player ranks up.
 
 That's the rankup configuration done, so let's just do `/pru reload` to apply the changes.
