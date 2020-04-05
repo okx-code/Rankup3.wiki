@@ -1,7 +1,5 @@
 Ranks have 3 basic options: The rank name, the next rank and the rank's requirements. It may also include commands or custom messages. Commands and custom messages support [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders.
 
-**All rankups must have a rank, next, and requirements section**.
-
 The requirements are a list of strings with each element looking like `<requirement> [sub-requirement] <amount>`. Commands do not require a preceding `/` and are also a list.
 
 <!--     # at the very top is the name of the configuration section
@@ -31,8 +29,14 @@ Bare necessity with a money requirement, no comments:
         - 'money 0'-->
 
 
-Each section of the rankups.yml file defines a rankup from the *rank* group to the *next* group. All rank names are associated with groups of the same name in your permissions plugin. Every rankup must have a *rank*, a *next*, and a list of *requirements*
+Each section of the rankups.yml file defines a rankup from the *rank* group to the *next* group. All rank names are associated with groups of the same name in your permissions plugin. **Every rankup must have a *rank*, a *next*, and a list of *requirements***
 
 ## rank
 
-The **rank** of a rank is one of the basic parts of a rankup.
+The **rank** of a rank is one of the basic parts of a rankup. They are the permissions group that this rankup start from.
+
+## next
+
+The **next** part of a rank defines what permsisions group a player will move to once they complete the rankup.
+
+## requirements
