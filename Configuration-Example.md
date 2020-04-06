@@ -40,7 +40,7 @@ Let's say you don't have the xp levels needed. It says in chat:
 
 Oh no! Looks like something's broken. We didn't put money anywhere in our config!
 
-Actually, it's not broken. This is just the default message when you don't satisfy the requirements. Go into the Rankup configuration folder, then go into `locale`, and open `en.yml`. Right there at the top of the file, you can see the message: `requirements-not-met: "You need {MONEY} money to rankup."`. We could change the message here to something about xp-levels, but what if we wanted to add more ranks that needed money to rankup? Luckily, Rankup is highly configurable and you can change messages on a per-rank basis. Let's go back to rankups.yml.
+Actually, it's not broken. This is just the default message when you don't satisfy the requirements. Go into the Rankup configuration folder, then go into `locale`, and open `en.yml`. Right there at the top of the file, you can see the message: `requirements-not-met: "You need {MONEY} money to rankup."`. We could change the message here to something about xp-levels, but what if we wanted to add more ranks that needed money to rankup? It wouldn't make sense for the rankup that needs money. Luckily, Rankup is highly configurable and you can change messages on a per-rank basis. Let's go back to rankups.yml.
 
 ```yaml
 beginner:
