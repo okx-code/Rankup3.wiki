@@ -1,7 +1,5 @@
 Ranks have 3 basic options: The rank name, the next rank and the rank's requirements. It may also include commands or custom messages. Commands and custom messages support [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders.
 
-The requirements are a list of strings with each element looking like `<requirement> [sub-requirement] <amount>`. Commands do not require a preceding `/` and are also a list.
-
 <!--     # at the very top is the name of the configuration section
      # this name doesn't matter, as long as it's unique
      a:
@@ -72,3 +70,34 @@ member:
 ```
 
 You may define as many comamnds as you like - they support all [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders), and all PlaceholderAPI placeholders as well.
+
+Commands do not require a preceding `/`.
+
+## Custom Messages (optional)
+
+All rankups support custom messages. To make a custom message find the custom message you want to change in `locale/en.yml` (or your preferred locale file). Let's use the first one, *requirements-not-met*, as an example:
+```yaml
+rankup:
+  requirements-not-met: "&cYou need {MONEY} money to rankup."
+```
+To change this, copy the path (including the rankup: bit) to the rankup:
+
+```yaml
+member:
+  rank: 'guest'
+  next: 'member'
+  rankup:
+    requirements-not-met: "&cYou need {MONEY} money to rankup."
+```
+
+For prestiges you should use the `prestige:` section of your locale file, like so:
+
+```yaml
+prestige1:
+  from: 'member'
+  to: 'guest'
+  rank: 'p1'
+  next: 'p2'
+  prestige:
+    requirements-not-met: "&cYou need {MONEY} money to rankup."
+```
