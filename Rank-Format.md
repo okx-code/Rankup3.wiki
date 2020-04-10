@@ -93,7 +93,7 @@ member:
 For prestiges you should use the `prestige:` section of your locale file, like so:
 
 ```yaml
-prestige1:
+prestige2:
   from: 'member'
   to: 'guest'
   rank: 'p1'
