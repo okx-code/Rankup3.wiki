@@ -40,3 +40,20 @@ The **rank** of a rank is one of the basic parts of a rankup. They are the permi
 The **next** part of a rank defines what permsisions group a player will move to once they complete the rankup.
 
 ## requirements
+
+This defines a list of requirements the a player needs to satify in order to rankup from *rank* to *next*.
+
+It is defined like this:
+
+```yaml
+member:
+  rank: 'guest'
+  next: 'member'
+  requirements
+  - 'requirement1'
+  - 'requirement2'
+```
+
+Requirements are in the format `requirement-name value`. Some requirements support sub-requirements, and can be used like `requirement-name sub-requirement value`. For example: `mob-kills skeleton 100`. Requirements may also be deductible, which means that they do something like deduct money when a player ranks up. All deductible requirements may be made non-deductible (that is: it does the same checks but won't take away money or xp etc) by adding a *h* to the end of the requirement name. For example: `money`, `moneyh`.
+
+[A list of requirements is available here.](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
