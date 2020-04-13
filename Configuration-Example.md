@@ -69,7 +69,7 @@ Hmm, we hover over the emerald block and it says "Confirm. Rankup to member", bu
 
 ![Confirm. Rankup to member.](https://i.imgur.com/US7layr.png)
 
-Go to config.yml and find the `gui.rankup` section. You can see here it has what we saw:
+Go back to locale/en.yml and find the `rankup.gui.rankup` section. You can see here it has what we saw:
 
 ```yaml
   rankup:
@@ -83,19 +83,27 @@ Go to config.yml and find the `gui.rankup` section. You can see here it has what
     lore: '&6Rankup to &b{RANK}'
 ```
 
+We're going to change the lore to tell players how many xp levels they need. We could do it in this file, but again, it would apply for all the ranks. Let's just change it for this one rank.
+
+Modify your rankups.yml like so:
+
 Let's change the lore to tell players how many xp levels they need.
 ```yaml
+beginner:
+  rank: beginner
+  next: member
+  requirements:
+  - xp-level 5
   rankup:
-    material: EMERALD_BLOCK
-    # index can be separated by spaces to show in multiple groups
-    # for example: 0-3 9-12 18-21
-    # you can also just use a single number instead of a range.
-    index: 0-3
-    name: '&a&lConfirm'
-    # lore is optional
-    lore: |-
-      &6Rankup to &b{RANK}
-      &eCosts {AMOUNT xp-level} xp levels.
+    requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
+    gui:
+      rankup:
+        material: EMERALD_BLOCK
+        index: 0-3
+        name: '&a&lConfirm'
+        lore: |-
+          &6Rankup to &b{RANK}
+          &eCosts {AMOUNT xp-level} xp levels.
 ```
 Save and run `/pru reload`, and try `/rankup` again.
 
