@@ -87,7 +87,6 @@ We're going to change the lore to tell players how many xp levels they need. We 
 
 Modify your rankups.yml like so:
 
-Let's change the lore to tell players how many xp levels they need.
 ```yaml
 beginner:
   rank: beginner
