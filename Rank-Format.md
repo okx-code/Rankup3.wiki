@@ -56,6 +56,21 @@ Requirements are in the format `requirement-name value`. Some requirements suppo
 
 [A list of requirements is available here.](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 
+You can also specify requirements by prestige. For example, if you had ranks A and B, and the prestiges P1 and P2, you might have this in your rankups.yml:
+
+```yaml
+a:
+  rank: 'a'
+  next: 'b'
+  requirements:
+    default: # used when a player hasn't prestiges
+      - money 100
+    p1: # used in p1
+      - money 200
+    p2: # used in p2
+      - money 300
+```
+
 ## commands (optional)
 
 A list of commands to run when a player ranks up.
