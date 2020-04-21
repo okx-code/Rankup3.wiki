@@ -63,13 +63,14 @@ a:
   rank: 'a'
   next: 'b'
   requirements:
-    default: # used when a player hasn't prestiges
+    default: # used when a player hasn't prestiged
       - money 100
     p1: # used in p1
       - money 200
     p2: # used in p2
       - money 300
 ```
+To use these, you must also have prestige enabled in the config.
 
 ## commands (optional)
 
