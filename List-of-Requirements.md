@@ -1,4 +1,10 @@
-# This page is WIP. Requirements are being made into a different format.
+Deductible requirements perform an action when a player ranks up, such as taking away XP or money.
+
+Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>` as opposed to `<requirement> <amount>` in the requirements list in the configuration file. <br/>
+In placeholders, sub-requirements are `<requirement>#<sub-requirement>`.
+For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone} stone left to break.'`, or, in PlaceholderAPI, `%rankup_requirement_block-break#stone%`
+
+# Requirements
 
 ### `money`, `moneyh`
 
@@ -10,16 +16,45 @@ This will mean a player has to have 4000 of whatever your unit of currency may b
 
 You may also use the **`moneyh`** requirement. The only difference is that the **`moneyh`** requirement will not take away any money when a player ranks up.
 
-## Notes
+### `xp-level`, `xp-levelh`
 
+Represents the number of xp levels a player has. `xp-level` will take away xp levels on /rankup, and `xp-levelh` will not. Usage: `xp-level 10`
 
+### `playtime-minutes`
 
+Counts the total number of minutes played. Uses the internal Minecraft statistic, viewable by pressing Escape and then Statistics. Usage: `playtime-minutes 60`
 
-Deductible requirements perform an action when a player ranks up, such as taking away XP or money.
+### `group`
 
-Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>` as opposed to `<requirement> <amount>` in the requirements list in the configuration file. <br/>
-In placeholders, sub-requirements are `<requirement>#<sub-requirement>`.
-For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone} stone left to break.'`, or, in PlaceholderAPI, `%rankup_requirement_block-break#stone%`
+Requires a player to be in an additional group on top of the rankup group. You may define a list with this requirement, and a player needs to be in at least one of the groups. For example:
+
+    group one two three
+
+To pass this requirement, a player needs to be in at least one of the groups one, two, or three.
+
+### `permission`
+
+Requires a player to have a certain permission before ranking up. You may define multiple permissions, and a player needs to be in at least one of them to rankup. Usage: `permission permission.one permission.two`
+
+### world
+
+Requires a player to be in any of the worlds listed. World names are separated by spaces. Usage: `world nether the_end`
+
+### player-kills
+
+Counts the number of times the player ranking up has killed another player. Uses the internal Minecraft statistic.
+
+# Other requirements
+
+## VotingPlugin
+
+### `votingplugin-votes`
+
+Counts the total number of votes a player has. Usage: `votingplugin-votes 100`. Is not deductible.
+
+### `votingplugin-points`, `votingplugin-pointsh`
+
+Represents the current amount of points a player has. `votingplugin-points` will take away the points after ranking up, `votingplugin-pointsh` will not. Usage: `votingplugin-points 100`.
 
 For `placeholder` requirements, use the placeholder itself: `{AMOUNT_DONE placeholder#votes}` for `placeholder %votes% >= 10`
 
