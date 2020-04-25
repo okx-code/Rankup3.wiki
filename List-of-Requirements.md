@@ -36,11 +36,11 @@ To pass this requirement, a player needs to be in at least one of the groups one
 
 Requires a player to have a certain permission before ranking up. You may define multiple permissions, and a player needs to be in at least one of them to rankup. Usage: `permission permission.one permission.two`
 
-### world
+### `world`
 
 Requires a player to be in any of the worlds listed. World names are separated by spaces. Usage: `world nether the_end`
 
-### player-kills
+### `player-kills`
 
 Counts the number of times the player ranking up has killed another player. Uses the internal Minecraft statistic.
 
