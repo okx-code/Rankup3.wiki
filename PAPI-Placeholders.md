@@ -22,3 +22,4 @@ Placeholders are included within the Rankup plugin, a downloaded expansion is no
 | `%rankup_rank_requirement_<rank>_<requirement>[_<left/percent_left/percent_done>]` | As above, but for ranking up to a certain `<rank>`
 | `%rankup_rank_money_<rank>%` | The money requirement to rankup from **<rank>**. This is formatted.
 | `%rankup_rank_money_<rank>_left%` |
+| `%rankup_status_<rank>%` | The status of the rank of the given rank for the player. By default, returns "Complete" for rankups the player has completed, "Current" for the rankup the player is currently in, and "Incomplete" for rankups the player has not completed.
