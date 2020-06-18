@@ -121,24 +121,6 @@ You may define as many comamnds as you like - they support all [config placehold
 
 Commands do not require a preceding `/`.
 
-## displayname (optional)
-
-Sets the display name for a rank. Used only in current_rank_name, next_rank_name, current_prestige_name, and next_prestige_name placeholders.
-
-Usage:
-
-```yaml
-a:
-  rank: 'a'
-  next: 'b'
-  requirements: []
-  displayname: '[A]'
-```
-
-For example, when you use the placeholder %rankup_current_rank_name% (in PlaceholderAPI) or {CURRENT_RANK_NAME} (in the config files), it will show up as `[A]` instead of `A`.
-
-Note that this is only partially supported in config placeholders. However, PlaceholderAPI placeholders using the display name is fully supported.
-
 ## Custom Messages (optional)
 
 All rankups support custom messages. To make a custom message find the custom message you want to change in `locale/en.yml` (or your preferred locale file). Let's use the first one, *requirements-not-met*, as an example:
