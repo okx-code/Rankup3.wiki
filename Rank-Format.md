@@ -28,14 +28,33 @@ Bare necessity with a money requirement, no comments:
 
 
 Each section of the rankups.yml file defines a rankup from the *rank* group to the *next* group. All rank names are associated with groups of the same name in your permissions plugin. **Every rankup must have a *rank*, a *next*, and a list of *requirements***
+  
 
 ## rank
 
 The **rank** of a rank is one of the basic parts of a rankup. They are the permissions group that this rankup start from.
 
+This is mandatory in all cases except for the first prestige.
+
 ## next
 
-The **next** part of a rank defines what permsisions group a player will move to once they complete the rankup.
+The **next** part of a rank defines what permsisions group a player will move to once they complete the rankup. This is mandatory in every rankup.
+
+## from and to
+
+The **from** and **to** options are manadtory for all prestiges while you have group-based rankup enabled. They specify the rankup a player needs to acheive to be able to use a prestige, and the rankup a player is moved to.
+
+```yaml
+first:
+  from: 'B'
+  to: 'A'
+  next: 'P1'
+  requirements:
+    - 'money 10000'
+```
+When a player achieves B rank, they will be able to /prestige to P1. If you are using group-based rankups, they will be removed from the B group (from), and added to the A group (to) and the P1 group (next).
+
+If you have group-based rankup disabled (`permission-rankup` is set to `true` in `config.yml`), these options are not mandatory and will do nothing if used.
 
 ## requirements
 
@@ -56,6 +75,17 @@ Requirements are in the format `requirement-name value`. Some requirements suppo
 
 [A list of requirements is available here.](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 
+All rankups must include a list of requirements. If you do not want to include any requirements, do it like so:
+
+```yaml
+a:
+  rank: 'a'
+  next: 'b'
+  requirements: []
+```
+
+### Prestige-based requirements
+
 You can also specify requirements by prestige. For example, if you had ranks A and B, and the prestiges P1 and P2, you might have this in your rankups.yml:
 
 ```yaml
@@ -70,6 +100,8 @@ a:
     p2: # used in p2
       - money 300
 ```
+When a player ranks up from a -> b, they will be charged $100 first, then $200 after they have prestiged to p1, then $300 when they have prestiges to p2.
+
 To use these, you must also have prestige enabled in the config.
 
 ## commands (optional)
@@ -88,6 +120,10 @@ member:
 You may define as many comamnds as you like - they support all [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders), and all PlaceholderAPI placeholders as well.
 
 Commands do not require a preceding `/`.
+
+## displayname (optional)
+
+Sets the display name for a rank. Used only in current_rank_name, next_rank_name, current_prestige_name, and next_prestige_name placeholders.
 
 ## Custom Messages (optional)
 
