@@ -125,6 +125,18 @@ Commands do not require a preceding `/`.
 
 Sets the display name for a rank. Used only in current_rank_name, next_rank_name, current_prestige_name, and next_prestige_name placeholders.
 
+Usage:
+
+```yaml
+a:
+  rank: 'a'
+  next: 'b'
+  requirements: []
+  displayname: '[A]'
+```
+
+For example, when you use the placeholder %rankup_current_rank_name%, it will show up as `[A]` instead of `A`.
+
 ## Custom Messages (optional)
 
 All rankups support custom messages. To make a custom message find the custom message you want to change in `locale/en.yml` (or your preferred locale file). Let's use the first one, *requirements-not-met*, as an example:
