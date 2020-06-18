@@ -135,7 +135,7 @@ a:
   displayname: '[A]'
 ```
 
-For example, when you use the placeholder %rankup_current_rank_name%, it will show up as `[A]` instead of `A`.
+For example, when you use the placeholder %rankup_current_rank_name% (in PlaceholderAPI) or {CURRENT_RANK_NAME} (in the config files), it will show up as `[A]` instead of `A`.
 
 ## Custom Messages (optional)
 
