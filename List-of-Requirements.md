@@ -80,6 +80,7 @@ S means "supports sub-requirements?". D means "is deductible?".
 | `block-break` | integer | yes | no | The amount of times a player has broken a block | `block-break stone 1000`
 | `craft-item` | integer | yes | no | The amount of times a player has crafted an item | `craft-item stone_bricks 256`
 | `total-mob-kills` | integer | no | no | The total amount of mob kills a player has | `total-mob-kills 500`
+| `advancement` | string | no | no | Checks for a specific Minecraft advancement | `advancement story/obtain_armor`
 | `placeholder` |  `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=`, `==` | no | no | Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly** (`==` uses numbers). The other operations convert the string and the placeholder to a number first. Prefer the `>=` placeholder where possible. | `placeholder %server_tps% >= 19`
 | `mcmmo` | integer | yes | no | Requires a player to have a certain level in an McMMO skill. | `mcmmo archery 1000`
 | `mcmmo-power-level` | integer | no | no | Requires a player to have a certain power level in McMMO. | `mcmmo-power-level 500`
