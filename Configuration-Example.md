@@ -9,7 +9,7 @@ Firstly you need to know a couple things:
 ***
 
 ## Your First Rank
-The first time you start your server **with Rankup installed** you will have to set up your ranks. Stop your server to safely work on the files and open the **rankups.yml** file. It will look like [this](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml). We recommend you take your time to read through it. Be sure to read all the comments (all text with a # in front of it) highlight everything and then delete the text. This will make everything easier to read.
+The first time you start your server **with Rankup installed** you will have to set up your ranks. Stop your server to safely work on the files and open the **rankups.yml** file. It will look like **[this](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)**. We recommend you take your time to read through it. Be sure to read all the comments (all text with a # in front of it) highlight everything and then delete the text. This will make everything easier to read.
 
 As mentioned before, we will be using the permissions plugin **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** to manage our groups. We will be assuming you have already made groups for your ranks.
 
