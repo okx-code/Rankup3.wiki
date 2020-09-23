@@ -4,7 +4,7 @@
 
 #### Do I need to add a command to manually change a player's group?
 
-No, Rankup automatically changes a player's groups when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L43) (default).
+No, Rankup automatically changes a player's groups when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
 
 #### Does this clear a player's other groups or just change their rankup group?
 
