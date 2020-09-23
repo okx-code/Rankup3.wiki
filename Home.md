@@ -17,7 +17,7 @@ Here you can find all the requirements you can use as well as how you can make c
 On the Rank Format page you will be able to see how a rank will/should look after you're done with it.
 
 # [Config Placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders)
-These are placeholders you can use to further customize your locale or when requirements are or aren't met properly
+This page contains a list of placeholders for use in your configuration files further customize your rankups.
 
 # [PAPI Placeholders](https://github.com/okx-code/Rankup3/wiki/PAPI-Placeholders)
 Rankup3 has PlaceholderAPI support! here you can view the included placeholders.
