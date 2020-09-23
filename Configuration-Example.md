@@ -1,15 +1,33 @@
-This example will cover the basics of the Rankup plugin. You will setup a rankup, and be given an overview of basic configuration options.
+## The Basics
+Firstly you need to know a couple things:
+* Rankup requires you to make groups using a group management plugin. We recommend **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** and we will be using it throughout this example.
+* Each rank needs a name, rank, next rank and a requirement to be valid.
+* You can only have one starter rank, multiple _"roots"_ aren't possible yet.
+* The last rank of a _"ladder"_ (all the ranks) doesn't have to be listed. the previous one will refer to it and that is enough.
+* If you put a "#" in the code, everything that comes after it is known as a _"comment"_. Meaning, that it is just a comment and the plugin will ignore that text. If you're using a source code text editor like Notepad++, which we recommend, it will be a different color than the rest of the "real" code.
 
-Let's make a simple server with one rankup. We will use the permissions plugin [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) for this example. Players will start as a beginner and can rankup to member once they have earnt 5 xp levels.
+***
 
-First, let's remove the example ranks in rankups.yml and replace it with this:
+## Your First Rank
+The first time you start your server **with Rankup installed** you will have to set up your ranks. Stop your server to safely work on the files and open the **rankups.yml** file. It will look like [this](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml). We recommend you take your time to read through it. Be sure to read all the comments (all text with a # in front of it) highlight everything and then delete the text. This will make everything easier to read.
 
+As mentioned before, we will be using the permissions plugin **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** to manage our groups. We will be assuming you have already made groups for your ranks.
+
+Here's an example using:
+* Name: beginner (this name doesn't actually matter, it can be anything. We just named it beginner because the rank it refers to is beginner.)
+* Rank: beginner
+* Next: member (this is the next rank. As you can see it's not mentioned in the actual file, but it _does exist_.)
+* Requirements: - 'xp-level 5' (notice the _"indentation"_ of 2 spaces. That's very important in a YAML file.)
+
+**NOTE:** _"rank"_ and _"next"_ are **CaSE SenSItive!**
+
+We will be building upon this example as we go on.
 ```yaml
 beginner:
-  rank: beginner
-  next: member
+  rank: 'beginner'
+  next: 'member'
   requirements:
-  - xp-level 5
+    - 'xp-level 5'
 ```
 
 Let's see what's going on, on a line-by-line basis:
