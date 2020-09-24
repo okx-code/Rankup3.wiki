@@ -1,27 +1,37 @@
 ## The Basics
 Firstly you need to know a couple things:
-* Rankup requires you to make groups using a group management plugin. We recommend **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** and we will be using it throughout this example.
-* Each rank needs a name, rank, next rank and a requirement to be valid.
-* You can only have one starter rank, multiple _"roots"_ aren't possible yet.
-* The last rank of a _"ladder"_ (all the ranks) doesn't have to be listed. the previous one will refer to it and that is enough.
-* If you put a "#" in the code, everything that comes after it is known as a _"comment"_. Meaning, that it is just a comment and the plugin will ignore that text. If you're using a source code text editor like Notepad++, which we recommend, it will be a different color than the rest of the "real" code.
+* Rankup requires Vault and a Vault-Compatible Group Management Plugin to change users' groups automatically when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
+* Rankup requires a group for each rank to be created before groups can be added automatically.
+* We strongly recommend **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** for group management and we will be using it throughout this example.
+
+## Starting to Format
+
+* Each rank needs a name, rank, next rank, and a requirement to be valid.
+* You can only have one starter rank as multiple _"roots"_ aren't possible. Multiple roots will cause the following error:
+`[Server] ERROR [Rankup] Multiple root rankup nodes detected (a root rankup nodes is a rankup that does not have anything that ranks up to it). This may lead to inconsistent behaviour.`
+* The last rankup of a _"ladder"_ (all the ranks) should refer to the last rank in `next:`. This rank should not be the `rank:` of any another rankup step.
+* If you put a "#" in the code, everything that comes after it is known as a _"comment"_. These indicate non-functional code which the plugin will ignore. Use these to embed notes in your config wherever necessary. 
+* If you're using a source code editor like Notepad++, Sublime Text, Visual Studio, Emacs, Vim, etc, "syntax highlighting" may color your functional code differently from comments (which we recommend).
+* Validate your code's syntax before, during, and after making changes to the .yml files specifically.
 
 ***
 
 ## Your First Rank
-The first time you start your server **with Rankup installed** you will have to set up your ranks. Stop your server to safely work on the files and open the **rankups.yml** file. It will look like **[this](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)**. We recommend you take your time to read through it. Be sure to read all the comments (all text with a # in front of it) highlight everything and then delete the text. This will make everything easier to read.
+The first time you start your server **with Rankup installed** the default [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml), [config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml), and [locale](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale) will generate like [this](https://github.com/okx-code/Rankup3/tree/master/src/main/resources). Stop your server once the plugins have loaded. The **[rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)** file is where you will add your ranks to. We recommend you take your time to read through it and all the comments. You can safely remove the comments and refer to them in the above link if you prefer. Make sure to preserve the syntax outside the comments if you do delete large portions of comments. 
+
+**IMPORTANT:** If you change the configuration file while the server is running, some settings may not be applied till the next restart. However, you can safely work on the rankups.yml, prestiges.yml, and locale files while the server is running and use the command `/rankup3 reload` or `/pru reload` to apply any saved changes.
 
 As mentioned before, we will be using the permissions plugin **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** to manage our groups. We will be assuming you have already made groups for your ranks.
 
 Here's an example using:
-* Name: beginner (this name doesn't actually matter, it can be anything. We just named it beginner because the rank it refers to is beginner.)
+* Name: beginner (this 'name' isn't used by Rankup, it can be anything, even the group in `rank:` or `next:`. We named it beginner since it contains the `rank: beginner`.)
 * Rank: beginner
-* Next: member (this is the next rank. As you can see it's not mentioned in the actual file, but it _does exist_.)
-* Requirements: - 'xp-level 5' (notice the _"indentation"_ of 2 spaces. That's very important in a YAML file.)
+* Next: member
+* Requirements: - 'xp-level 5' (notice the _"indentation"_ of 2 spaces. That's very important because YAML files are whitespace/formatting sensitive.)
 
-**NOTE:** _"rank"_ and _"next"_ are **CaSE SenSItive!**
+**NOTE:** `'rank'` and `'next'` are **Case Sensitive!**
 
-We will be building upon this example as we go on.
+We will use this example and build on it throughout this tutorial.
 ```yaml
 beginner:
   rank: 'beginner'
@@ -32,33 +42,39 @@ beginner:
 
 Let's see what's going on, on a line-by-line basis:
 
-1. `beginner:` This says that this part is a separate rankup. You must include this line at the start of every rank. Rankup doesn't really use the name here, so it doesn't matter what you put as long as it's different for every rank.
-2. `rank: beginner` Players must be in the group called beginner to be able to use this rankup.
-3. `next: member` When a player completes this rankup, we want to put them in the member group.
+1. `beginner:` This says that the following subsections are part of a separate rankup step in the rankup ladder. You must name each rankup step to start a new rankup, but the name is unused by rankup (you'll never see it reproduced in text unless it's an error). What you name is unimportant as long as it's unique for every rankup step.
+2. `rank: beginner` Players must be in the group called beginner to be able to use this rankup step.
+3. `next: member` When a player meets the requirements to and uses `/rankup` to complete this rankup, this is the group rankup will move them to.
 4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have [many different kinds of requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).
-5. `- xp-level 5` But the only requirement we want is for a player to have 5 xp levels. If we wanted to let them keep the xp levels when ranking up, we could use `xp-levelh` instead of `xp-level`. `xp-level` will take the xp away once a player ranks up.
+5. `- xp-level 5` This example assumes the only requirement we want for a player to rankup is 5 xp levels. If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` instead of `xp-level`. `xp-level` will take the given number of levels away once a player ranks up.
 
-That's the rankup configuration done, so let's just do `/pru reload` to apply the changes.
+That's our first rank in rankups.yml done, so let's use `/pru reload` to apply the changes.
 
-If you use LuckPerms' display names feature, you should use the display names instead of the group names in rankup's config. We want the default rank people start in to be the beginner rank, so we're going to run the command:
+**IMPORTANT:** If you use LuckPerms `displayname.<name>` feature, you should use the display names for your groups instead of the literal group names in rankups.yml lines like `rank:`, `next:`, `from:`, `to:`, etc.
+
+We want the default rank people start in to be the beginner rank, so we're going to run the command:
 
     /lp group default setdisplayname beginner
 
-Alternatively, you could use `rank: default` in the config and not set the display name instead of `rank: beginner`, but having it as beginner would make it show as beginner in /ranks, which looks a bit nicer.
+Alternatively, you could use `rank: default` in the config and not set the display name, but displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`.
 
-Let's also create the member group, otherwise the plugin won't be able to put someone in that group:
+Let's also create the group `member`, otherwise Rankup won't change the player's group:
 
     /lp creategroup member
 
-Now, make sure you're in the default/beginner group, and type /rankup.
+Now, make sure you're in the default group named beginner and type /rankup to rankup the ladder to member.
 
 Let's say you don't have the xp levels needed. It says in chat:
 
     You need {MONEY} money to rankup.
 
-Oh no! Looks like something's broken. We didn't put money anywhere in our config!
+Oh no! Looks like something's broken. We didn't write money anywhere!
 
-Actually, it's not broken. This is just the default message when you don't satisfy the requirements. Go into the Rankup configuration folder, then go into `locale`, and open `en.yml`. Right there at the top of the file, you can see the message: `requirements-not-met: "You need {MONEY} money to rankup."`. We could change the message here to something about xp-levels, but what if we wanted to add more ranks that needed money to rankup? It wouldn't make sense for the rankup that needs money. Luckily, Rankup is highly configurable and you can change messages on a per-rank basis. Let's go back to rankups.yml.
+Don't worry! Nothing has broken yet. This is just the default message when you don't satisfy the requirements for a rankup step.
+
+Lets change our default messages!
+
+Open the `locale` folder and open `en.yml` or your locale of choice. At the very top of the file, you can see the message we just recieved in chat: `requirements-not-met: "You need {MONEY} money to rankup."`. We could change the message here to something about `{AMOUNT_DONE xp-levels}`, but what if we wanted to add more ranks that needed money to rankup? It wouldn't make sense for future rankups that need money. Luckily Rankup is highly configurable, allowing you to change default/canned messages and messages on a per-rank basis. Let's go back to rankups.yml.
 
 ```yaml
 beginner:
@@ -70,7 +86,7 @@ beginner:
     requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
 ```
 
-We added the custom mesage here, but also a line saying `rankup:`. We need this, because if you look at `locale/en.yml` again, the `rankup:` bit is in there too. The path for custom messages for rankups must be the same as in this file.
+Here we've copied the message and a heading for `rankup:`. This tells rankup which section of the locale's messages we are overwriting for this rankup. The path for custom messages for rankups must be the same as in our locale file.
 
 Notice that we are using the **AMOUNT_DONE** and **AMOUNT** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders). These show how much progress a player has made towards different requirements.
 
