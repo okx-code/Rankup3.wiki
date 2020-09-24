@@ -1,5 +1,5 @@
 ## The Basics
-Firstly you need to know a couple things:
+First you need to meet some requirements to use Rankup:
 * Rankup requires Vault and a Vault-Compatible Group Management Plugin to change users' groups automatically when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
 * Rankup requires a group for each rank to be created before groups can be added automatically.
 * We strongly recommend **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** for group management and we will be using it throughout this example.
