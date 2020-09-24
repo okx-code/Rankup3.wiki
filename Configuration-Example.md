@@ -25,12 +25,12 @@ The first time you start your server **with Rankup installed** the default **[ra
 As mentioned before, we will be using the permissions plugin **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** to manage our groups. We will be assuming you have already made groups for your ranks.
 
 Here's an example using:
-* Name: beginner (this 'name' isn't used by Rankup, it can be anything, even the group in `rank:` or `next:`. We named it beginner since it contains the `rank: beginner`.)
-* Rank: beginner
-* Next: member
-* Requirements: - 'xp-level 5' (notice the _"indentation"_ of 2 spaces. That's very important because YAML files are whitespace/formatting sensitive.)
+* name: beginner (this 'name' isn't used by Rankup, it can be anything, even the group in `rank:` or `next:`. We named it beginner since it contains the `rank: beginner`.)
+* rank: beginner
+* next: member
+* requirements: - 'xp-level 5' (notice the _"indentation"_ of 2 spaces. That's very important because YAML files are whitespace/formatting sensitive.)
 
-**NOTE:** `'rank'` and `'next'` are **Case Sensitive!**
+**NOTE:** Headings like `'rank'` and `'next'` are **Case Sensitive!**
 
 We will use this example and build on it throughout this tutorial.
 ```yaml
@@ -42,11 +42,11 @@ beginner:
 ```
 
 Let's see what's going on, on a line-by-line basis:
-1. `beginner:` This says that the following subsections are part of a separate rankup step in the rankup ladder. You must name each rankup step to start a new rankup, but the name is unused by rankup (you'll never see it reproduced in text unless it's an error). What you name the step is unimportant as long as it's unique from every other rankup step.
-2. `rank: beginner` Players must be in the group called beginner to be able to use this rankup step.
-3. `next: member` When a player meets the requirements to and uses `/rankup` to complete this rankup, this is the group rankup will move them to.
-4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have many different kinds of [requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).
-5. `- xp-level 5` This example assumes the only requirement we want for a player to rankup is 5 xp levels. If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` instead of `xp-level`. `xp-level` will take the given number of levels away once a player ranks up.
+1. `beginner:` Indicates the following subsections are part of a separate rankup step in the rankup ladder. You must name each rankup step to start a new rankup, but the name is unused by rankup (you'll never see it reproduced in text unless it's an error). What you name the step is unimportant as long as it's unique from every other rankup step.
+2. `rank:` Sets the group players must be in to be able to use this rankup step. (`'beginner'` is our example current group identifier)
+3. `next:` When a player meets the requirements to and uses `/rankup` to complete this rankup, `next:` sets the group rankup will move the player to. (`'member'` is our example next group identifier)
+4. `requirements:` This starts the list of requirements a player needs to complete to rankup. Requirements use the format `- <requirement>` each on new lines following the `requirements:` header.
+5. `- xp-level 5` This example assumes the only requirement we want for a player to rankup is 5 xp levels as payment. If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` (compare) instead of `xp-level` (subtract). Rankup will only take the given number of any requirement (`xp-level 5` here) away once a player successfully ranks up. We only used one requirement for this example, but you can have many different kinds of [requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements) by following the above format.
 
 That's our first rank in rankups.yml done, so let's use `/pru reload` to apply the changes.
 
