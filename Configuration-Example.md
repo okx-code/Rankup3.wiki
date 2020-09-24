@@ -42,7 +42,7 @@ beginner:
 ```
 
 Let's see what's going on, on a line-by-line basis:
-1. `beginner:` This says that the following subsections are part of a separate rankup step in the rankup ladder. You must name each rankup step to start a new rankup, but the name is unused by rankup (you'll never see it reproduced in text unless it's an error). What you name is unimportant as long as it's unique for every rankup step.
+1. `beginner:` This says that the following subsections are part of a separate rankup step in the rankup ladder. You must name each rankup step to start a new rankup, but the name is unused by rankup (you'll never see it reproduced in text unless it's an error). What you name the step is unimportant as long as it's unique from every other rankup step.
 2. `rank: beginner` Players must be in the group called beginner to be able to use this rankup step.
 3. `next: member` When a player meets the requirements to and uses `/rankup` to complete this rankup, this is the group rankup will move them to.
 4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have many different kinds of [requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).
