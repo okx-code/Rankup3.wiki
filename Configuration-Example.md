@@ -148,6 +148,7 @@ Go back to locale/en.yml and find the `gui:` section under `rankup:`. Watch out 
 The `index` might look confusing so use this to get an idea!
 
 The `index` starts at 0 and goes to 8, as you can see in the image below.
+
 ![index for ease of access](https://i.imgur.com/ObvOjki.png)
 
 We're going to change the lore to tell players how many xp levels they need for this rankup specifically. We could do it in the `locale`, but it would apply to all ranks, which may not match the same requirements.
