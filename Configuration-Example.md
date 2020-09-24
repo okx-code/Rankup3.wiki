@@ -45,7 +45,7 @@ Let's see what's going on, on a line-by-line basis:
 1. `beginner:` This says that the following subsections are part of a separate rankup step in the rankup ladder. You must name each rankup step to start a new rankup, but the name is unused by rankup (you'll never see it reproduced in text unless it's an error). What you name is unimportant as long as it's unique for every rankup step.
 2. `rank: beginner` Players must be in the group called beginner to be able to use this rankup step.
 3. `next: member` When a player meets the requirements to and uses `/rankup` to complete this rankup, this is the group rankup will move them to.
-4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have [many different kinds of requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).
+4. `requirements:` This starts the list of requirements a player needs to complete to rankup. You can have many different kinds of [requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).
 5. `- xp-level 5` This example assumes the only requirement we want for a player to rankup is 5 xp levels. If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` instead of `xp-level`. `xp-level` will take the given number of levels away once a player ranks up.
 
 That's our first rank in rankups.yml done, so let's use `/pru reload` to apply the changes.
@@ -71,14 +71,14 @@ Let's say you **don't have** the xp levels needed. It will say in chat:
 You might think that there's something wrong somewhere, but that's not the case! This is just the default message when you don't match the requirements for a rankup step.
 
 So you have 2 options:
-1. Edit the `locale` for your language of choice, we will be using `en.yml`. This is more advanced and we will get into that later under the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example/_edit#advanced-example)** section. The change would affect **all rankups**.
+1. Edit the `locale` for your language of choice, we will be using `en.yml`. This is more advanced and we will get into that later under the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** section. The change would affect **all rankups**.
 
 or
 
 2. Add a section to each rankup displaying what is missing.
 Lets change our default messages!
 
-We will demonstrate both, but the `locale` option won't go as in-depth as the one under **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example/_edit#advanced-example)** will.
+We will demonstrate both, but the `locale` option won't go as in-depth as the one under **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** will.
 
 Alright, option 1:
 
@@ -179,7 +179,7 @@ Save and run `/pru reload`, which is totally safe, and try `/rankup` again.
 
 This is much better!
 
-That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files, check out the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example/_edit#advanced-example)** below or on other pages here on the wiki.
+That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files, check out the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** below or on other pages here on the wiki.
 ## Advanced Example
 
 _WIP_, thank you for your patience.
