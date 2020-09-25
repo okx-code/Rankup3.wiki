@@ -19,7 +19,7 @@ First you need to meet some requirements to use Rankup:
 ## Your First Rank
 The first time you start your server **with Rankup installed** the default **[rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)**, **[config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml)**, and **[locale](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale)** will generate like **[this](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)**. Stop your server once the plugins have loaded. The **[rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)** file is where you will add your ranks to. We recommend you take your time to read through it and all the comments. You can safely remove the comments and refer to them in the above link if you prefer. Make sure to preserve the syntax outside the comments if you do delete large portions of comments. 
 
-**IMPORTANT:** If you change the configuration file while the server is running, some settings may not be applied untill the next restart. However, you can safely work on the rankups.yml, prestiges.yml, and locale files while the server is running and use the command `/rankup3 reload` or `/pru reload` to apply any saved changes. Contrary to what you might believe, **reloading Rankup specifically with the built in command (`/pru reload`) will not cause issues**. If it does, then you've made a mistake somewhere in your code. Check your console, check out the **[FAQ](https://github.com/okx-code/Rankup3/wiki/FAQ)** or ask for support in the Discord server.
+**IMPORTANT:** If you change the configuration file while the server is running, some settings may not be applied untill the next restart. However, you can safely work on the rankups.yml, prestiges.yml, and locale files while the server is running and use the command `/rankup3 reload` or `/pru reload` to apply any saved changes. Contrary to what you might believe, **reloading Rankup specifically with the built in command (`/pru reload`) will not cause issues**. If it does, then you've made a mistake somewhere in your code. Check your console, check out the **[FAQ](https://github.com/okx-code/Rankup3/wiki/FAQ)** or ask for support in the [Rankup Section of Okx's Discord Server](https://discord.gg/zbkbhBj).
 
 
 As mentioned before, we will be using the permissions plugin **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** to manage our groups. We will be assuming you have already made groups for your ranks.
@@ -56,7 +56,7 @@ We want the default rank people start in to be the beginner rank, so we're going
 
     /lp group default setdisplayname beginner
 
-Alternatively, you could use `rank: default` in the config and not set the display name, but displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`.
+Alternatively, you could use `rank: default` in the config and not set the display name. However, displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`. Refer to the [LuckPerms Wiki Pages for Default Groups](https://luckperms.net/wiki/Default-Groups), your group management plugin's instructions, or the [Rankup Section of Okx's Discord Server](https://discord.gg/zbkbhBj) for more information or support on group handling.
 
 Let's also create the group `member`, otherwise Rankup won't change the player's group:
 
@@ -68,32 +68,38 @@ Let's say you **don't have** the xp levels needed. It will say in chat:
 
     You need {MONEY} money to rankup.
 
-You might think that there's something wrong somewhere, but that's not the case! This is just the default message when you don't match the requirements for a rankup step.
+You might think something went wrong, but that's not the case! This is the default message when you don't match the requirements for a rankup step.
 
 So you have 2 options:
-1. Edit the `locale` for your language of choice, we will be using `en.yml`. This is more advanced and we will get into that later under the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** section. The change would affect **all rankups**.
+1. Edit the `locale` for your language of choice. We will be using `en.yml`. Editing the locale is more advanced as it will require more planning. See the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** section for more information on changing messages to affect **all rankups**.
 
 or
 
-2. Add a section to each rankup displaying what is missing.
+2. Add a section to each rankup displaying what is missing. This is the method suggested by the plugin's author Okx.
+
+
 Lets change our default messages!
 
-We will demonstrate both, but the `locale` option won't go as in-depth as the one under **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** will.
+We will demonstrate both option 1. and 2., but option 1. is explored at length in the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)**.
 
 Alright, option 1:
 
-Open the `locale` folder and open your language of choice, in our case `en.yml`. At the very top of the file, you can see the message we just received in chat: `requirements-not-met: "You need {MONEY} money to rankup."`. Change the `{MONEY}` part to `{AMOUNT <requirement>}`, in our case `xp-level` and that _would_ "fix" the problem.
+Open the `locale` folder and open your language of choice, in our case `en.yml`.
 
-It would look like this afterwards:
+At the very top of the file, you can see the message we just received in chat: `requirements-not-met: "You need {MONEY} money to rankup."`. Changing the `{MONEY}` part to `{AMOUNT <requirement>}`, or in our case `xp-level`, will "fix" the problem.
 
-    requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
+Try changing the message like this:
 
-Let's see what's going on here on a per-placeholder basis this time:
-Here's the **[List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)** and the **[Config Placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders)**. All info below will also be mentioned there.
-* `{AMOUNT_DONE xp-level}` is the placeholder for how many levels you _already have_.
-* `{AMOUNT xp-level}` is the placeholder for how many levels you _need in total_.
+    requirements-not-met: "&cThis rank requires {AMOUNT xp-level} xp levels. You have {AMOUNT_DONE xp-level}, and need {AMOUNT_NEEDED xp-level} xp levels!"
 
-Unfortunately, this method **has 1 crucial flaw**, for example what if we wanted to add more ranks that needed money instead of xp to rankup? It wouldn't make sense for future rankups that need money, that would just leave us where we started. Luckily Rankup is highly configurable, allowing you to change canned (default) messages and messages on a **per-rank basis**. Let's go back to rankups.yml and use option 2 instead.
+Let's review the message on a per-placeholder basis this time:
+* `{AMOUNT xp-level}` is the placeholder for how many levels the rankup step requires, as defined in the rankup step's `requirements:` section.
+* `{AMOUNT_DONE xp-level}` is the placeholder for how many levels the player _already has_.
+* `{AMOUNT_NEEDED xp-level}` is the placeholder for how many levels the player _needs_.
+A **[List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)** and **[Config Placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders)** will be useful for creating your ranks' requirements and messages.
+
+
+Unfortunately, using this method **has 1 drawback**. For example, what if we wanted to add more ranks that needed money instead of xp to rankup? It wouldn't make sense for future rankups that need money! We would put us back where we started. Luckily Rankup is highly configurable, allowing you to change canned (default) messages and messages on a **per-rank basis**. Let's go back to rankups.yml and use option 2.
 
 Option 2:
 
@@ -101,7 +107,7 @@ Option 2:
 rankup:
     requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
 ```
-Add the section above to the rank you're making. Be sure to properly _indent it_ (2 spaces). As you can see, this is exactly the same as what we had in the Option 1. It's sort of a per rank `locale`. After you've pasted it over to the `rankups.yml` file, your rank should look like this:
+Add the section above to the rank you're making. Be sure to properly _indent it_ (2 spaces). As you can see, this is exactly the same message we wrote in Option 1. This method uses a per rank message format identical to the structure in `locale`. You can customize the other messages from the locale by copying those lines or rewriting them into your ranks using the identical structure found in your locale. Continuing our example, after you've pasted the provided message into `rankups.yml` your rankup step should look like this:
 
 ```yaml
 beginner:
@@ -113,9 +119,9 @@ beginner:
     requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
 ```
 
-Let's analyse the last 2 lines:
-1. `rankup:` tells Rankup which section of the locale's messages we are overwriting for this particular rankup. The path for custom messages for rankups **must** be the same as in our locale file.
-2. `requirements-not-met: <text>` is what we're overwriting the `locale` with. You need to properly _indent_ it (2 spaces).
+Let's analyze the last 2 lines:
+1. `rankup:` tells Rankup which section of the locale's messages we are overwriting for this particular rankup. The path for custom messages for rankups **must** be the same as in our locale file. For example, changing the prestiges' messages requires `prestige:` which follows the same structure as rankup.
+2. `requirements-not-met: <text>` is the message we're overwriting from the `locale`. You need to properly _indent_ it as well (2 spaces).
 
 Let's try ranking up with the new message! Assuming you have 0 xp, it will look like this:
 
