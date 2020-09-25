@@ -46,7 +46,7 @@ Let's see what's going on, on a line-by-line basis:
 2. `rank:` Sets the group players must be in to be able to use this rankup step. (`'beginner'` is our example current group identifier)
 3. `next:` When a player meets the requirements to and uses `/rankup` to complete this rankup, `next:` sets the group rankup will move the player to. (`'member'` is our example next group identifier)
 4. `requirements:` This starts the list of requirements a player needs to complete to rankup. Requirements use the format `- <requirement>` each on new lines following the `requirements:` header.
-5. `- xp-level 5` This example assumes the only requirement we want for a player to rankup is 5 xp levels as payment. If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` (compare) instead of `xp-level` (subtract). Rankup will only take the given number of any requirement (`xp-level 5` here) away once a player successfully ranks up. We only used one requirement for this example, but you can have many different kinds of [requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements) by following the above format.
+5. `- xp-level 5` This example assumes the only requirement we want for a player to rankup is 5 xp levels as payment. If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` (compare) instead of `xp-level` (subtract). Rankup will only take the given number of any requirement (`xp-level 5` here) away once a player successfully ranks up. We only used one requirement for this example, but you can have many different kinds of **[requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)** by following the above format.
 
 That's our first rank in rankups.yml done, so let's use `/pru reload` to apply the changes.
 
@@ -56,7 +56,7 @@ We want the default rank people start in to be the beginner rank, so we're going
 
     /lp group default setdisplayname beginner
 
-Alternatively, you could use `rank: default` in the config and not set the display name. However, displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`. Refer to the [LuckPerms Wiki Pages for Default Groups](https://luckperms.net/wiki/Default-Groups), your group management plugin's instructions, or the [Rankup Section of Okx's Discord Server](https://discord.gg/zbkbhBj) for more information or support on group handling.
+Alternatively, you could use `rank: default` in the config and not set the display name. However, displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`. Refer to the **[LuckPerms Wiki](https://luckperms.net/wiki/Default-Groups)** pages for default groups , your group management plugin's instructions, or the **[Rankup Section](https://discord.gg/zbkbhBj)** of Okx's Discord Server for more information or support on group handling.
 
 Let's also create the group `member`, otherwise Rankup won't change the player's group:
 
