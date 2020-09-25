@@ -24,7 +24,7 @@ Rankup3 has PlaceholderAPI support! here you can view the included placeholders.
 
 # Support
 If you have any questions, we urge you to check out the **[FAQ page](https://github.com/okx-code/Rankup3/wiki/FAQ)** on this wiki. Hopefully it will be able to help you out!
-If you prefer live support, then maybe join our **[Discord Server](https://discord.gg/zbkbhBj)** and ask there! Live support only for Premium users, so **if you haven't bought Rankup3** or compiled it yourself, **then you are not entitled to live support**. Asking never hurts, though! 
+If you prefer live support, then maybe join our **[Discord Server](https://discord.gg/zbkbhBj)** and ask there! Live support is only for Premium users, so **if you haven't bought Rankup3** or compiled it yourself, **then you are not entitled to live support**. Asking never hurts, though! 
 
 # [For Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
 Interested in contributing or making your own set of requirements? Then this is the page you want to check out!
