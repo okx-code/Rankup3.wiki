@@ -13,9 +13,8 @@
 ### What Rankup version do I need for Minecraft version 1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
 > The latest Rankup version supports all Minecraft versions.
 ### I'm getting a PlaceholderAPI error:
-`Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
+> `Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
 Update your version of Rankup.
-
 ### Can I have a GUI for /ranks or /prestiges?
 > That is not possible with current Rankup releases. 
 > 
