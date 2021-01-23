@@ -26,6 +26,9 @@ Unlike Ranks, Prestiges do not currently support display-names or the GUI list f
 ***
 
 ## How to implement CUSTOM requirements.
+
+> Need more customisation? If you can write Java, see [Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
+
 **IMPORTANT:** Make sure the plugin you want to use supports **PlaceholderAPI** (PAPI), if it doesn't you won't be able to use it.
 
 First of all, you'll need a placeholder. It needs to output a **raw number**. That means that there can't be any periods/dots or comma's mixed in there.
