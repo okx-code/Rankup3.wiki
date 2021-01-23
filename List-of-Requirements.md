@@ -30,6 +30,11 @@ For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-
 
 # Soft-Dependent Requirements
 
+### What are Soft-dependent Requirements?
+
+well, these requirements below only work if you have the plugin they are for installed as well.
+**If you don't have the plugin you're using as a requirement installed, THEY WILL NOT WORK**
+
 | Name | Format | S | D | Description | Example
 | ---- | ------ | ---------------- | --------- | ----------- | -------
 | `placeholder` |  `%placeholder% <operation> string`. Operation can be any of: `=`, `<`, `>`, `<=`, `>=`, `==` | no | no | Compares the PlaceholderAPI placeholder with the string via the operation. `=` works with string placeholders and must match **exactly** (`==` uses numbers). The other operations convert the string and the placeholder to a number first. Prefer the `>=` placeholder where possible. | `placeholder %server_tps% >= 19`
