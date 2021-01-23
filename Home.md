@@ -11,7 +11,7 @@ This wiki will give you a quick start guide for Rankup and further information a
 The Configuration Example is where we recommend you get started when making a rank. It shows you the ins and outs of how to make a rank.
 
 # [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
-The Advanced Configuration Example is where we recommend you look for specific answers related to utilizing configuration options.
+The Advanced Configuration Example is where we recommend you look for specific answers related to utilizing configuration options together.
 
 # [Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 Here you can find all the requirements you can use as well as how you can make custom ones yourself.
