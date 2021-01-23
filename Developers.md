@@ -7,7 +7,7 @@ JavaPlugin.getPlugin(sh.okx.rankup.Rankup.class)
 
 ## Custom requirements
 
-If you would like to register your own requirements through Rankup, listen to the event [`sh.okx.rankup.event.RankupRegisterEvent`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/RankupRegisterEvent.java).
+If you would like to register your own requirements through Rankup, listen to the event [`sh.okx.rankup.events.RankupRegisterEvent`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/events/RankupRegisterEvent.java).
 
 When it is called, you can use `RankupRegisterEvent#addRequirement` to register requirements.
 
