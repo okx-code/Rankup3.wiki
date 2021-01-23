@@ -8,10 +8,10 @@ The Rankup3 wiki is being updated and maintained by NicBOMB and flurbudurbur.
 This wiki will give you a quick start guide for Rankup and further information about Rankup's configuration.
 
 # [Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
-The Configuration Example is where we recommend you get started when making a rank. It shows you the ins and outs of how to make a rank.
+The Configuration Example will get you started on the basics of making a rank.
 
 # [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
-The Advanced Configuration Example is where we recommend you look for specific answers related to utilizing configuration options together.
+The Advanced Configuration Example has specific answers for utilizing configuration options together.
 
 # [Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 Here you can find all the requirements you can use as well as how you can make custom ones yourself.
