@@ -23,7 +23,7 @@ On the Rank Format page you will be able to see how a rank will/should look afte
 This page contains a list of placeholders for use in your configuration files further customize your rankups.
 
 # [PAPI Placeholders](https://github.com/okx-code/Rankup3/wiki/PAPI-Placeholders)
-Rankup3 has PlaceholderAPI support! here you can view the included placeholders.
+Rankup3 has PlaceholderAPI support! Here you can view the included placeholders.
 
 # Support
 If you have any questions, we urge you to check out the **[FAQ page](https://github.com/okx-code/Rankup3/wiki/FAQ)** on this wiki. Hopefully it will be able to help you out!
