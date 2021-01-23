@@ -186,7 +186,4 @@ Save and run `/pru reload`, which is totally safe, and try `/rankup` again.
 
 This is much better!
 
-That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files, check out the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** below or on other pages here on the wiki.
-## Advanced Example
-
-_WIP_, thank you for your patience.
+That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files, check out the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)** below or on other pages here on the wiki.
