@@ -8,7 +8,8 @@
 ### 1. `heading:`
 The heading or "the name of the configuration section" is considered `completely unused` but is **required** for each rankup/prestige you create.  
 It holds **all** of the subsections of each distinct rankup/prestige.  
-An important note: it can be named anything, not just "heading". Examples throughout the wiki will change the name of this heading.  
+**An important note**: it can be named anything, not just "heading".  
+Examples throughout the wiki will change the name of this heading.  
 ### 2. `rank:`
 `rank:` defines the permission group a player must currently have to access this rankup, is mandatory in all Rankups **and Prestiges** except for the first prestige, and provides the placeholder `{RANK}`.
 ### 3. `next:`
