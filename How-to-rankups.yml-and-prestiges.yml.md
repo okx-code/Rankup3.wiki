@@ -1,7 +1,3 @@
-# Steps and Ladders
-## `/ranks` by default shows the entire Rankup "Ladder" or discrete set of Rankups available.
-## `/prestiges` instead shows the entire Prestige "Ladder" [when enabled](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21).
-### Each Rankup or Prestige is a step on their respective ladder.
 # How To `Rankups`  
 ## Each `heading:` in rankups.yml defines a Rankup from the current `rank:` group to the `next:` group which has some `requirements:`.  
 ### These are the **4 required sections** in the rankups.yml file necessary for a Rankup to be considered valid individually.  
