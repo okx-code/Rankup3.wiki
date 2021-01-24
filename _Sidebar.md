@@ -4,6 +4,7 @@
 - [How to Rankups](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#how-to-rankups)
   - [Optionals](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#optionals)
 - [How to Prestiges](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#how-to-prestiges)
+  - [What's Special About Prestiges?](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#whats-special-about-prestiges)
 
 ### [Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
 - [The basics](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#the-basics)
