@@ -1,5 +1,10 @@
 ### [Home](https://github.com/okx-code/Rankup3/wiki)
 
+### [How to rankups.yml and prestiges.yml](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml)
+- [How to Rankups](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#how-to-rankups)
+  - [Optionals](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#optionals)
+- [How to Prestiges](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#how-to-prestiges)
+
 ### [Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
 - [The basics](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#the-basics)
 - [Starting to Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)
@@ -13,8 +18,6 @@
 - [Sub-requirements in Placeholders](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#how-to-specify-sub-requirements-in-placeholders)
 - [List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list)
 - [Soft-dependent Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#soft-dependent-requirements)
-
-### [Rank Format](https://github.com/okx-code/Rankup3/wiki/Rank-Format)
 
 ### [Config Placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders)
 
