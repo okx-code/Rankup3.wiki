@@ -5,6 +5,10 @@ JavaPlugin.getPlugin(sh.okx.rankup.Rankup.class)
 ```
 [Rankups](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/RankList.java) can be retrieved though `Rankup#getRankups()`
 
+## Events
+
+Rankup provides a `PlayerRankupEvent` and a `PlayerPrestigeEvent` from versions 3.11 onwards.
+
 ## Custom requirements
 
 If you would like to register your own requirements through Rankup, listen to the event [`sh.okx.rankup.events.RankupRegisterEvent`](https://github.com/okx-code/Rankup3/blob/master/src/main/java/sh/okx/rankup/events/RankupRegisterEvent.java).
