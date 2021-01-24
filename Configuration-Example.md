@@ -1,7 +1,7 @@
 # The Basics
 ### First you need to meet some requirements to use Rankup:
-* Rankup requires Vault and a Vault-Compatible Group Management Plugin to change users' groups automatically when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
-* Rankup requires a group for each rank to be created before groups can be added automatically.
+* Rankup requires Vault and a Vault-Compatible Group Management Plugin.
+* Rankup requires a permission group for each rank/prestige to be created before it can change users' groups automatically when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
 * We strongly recommend **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** for group management and we will be using it throughout this example.
 
 # Steps and Ladders
@@ -11,7 +11,7 @@
 
 ## Starting to Format
 
-* Each rank needs a name, rank, next rank, and a requirement to be valid.
+* [Each rank needs a name, rank, next rank, and a requirement to be valid.](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#these-are-the-4-required-sections-in-the-rankupsyml-file-necessary-for-a-rankup-to-be-considered-valid-individually)
 * You can only have one starter rank as multiple _"roots"_ aren't possible. Multiple roots will cause the following error:
 `[Server] ERROR [Rankup] Multiple root rankup nodes detected (a root rankup nodes is a rankup that does not have anything that ranks up to it). This may lead to inconsistent behaviour.`
 * The last rankup of a ladder (all the ranks/prestiges) should refer to the last rank in `next:`. This rank should not be the `rank:` of any other step.
@@ -34,7 +34,7 @@ As mentioned before, we will be using the permissions plugin **[LuckPerms](https
 * next: member
 * requirements: - 'xp-level 5'
 
-**NOTE:** [though the `'beginner'` heading is unused](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#1-heading), `'rank'`, `'next'`, `'requirement'` and subsequent section names are **Case Sensitive!**
+#### **NOTE:** [though the `'beginner'` heading is unused](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#1-heading), `'rank'`, `'next'`, `'requirement'` and subsequent section names are **Case Sensitive!**
 
 We will use this example and build on it throughout this tutorial.
 ```yaml
@@ -54,14 +54,14 @@ Let's see what's going on, on a line-by-line basis:
 5. [`- xp-level 5`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements) This example assumes the only requirement we want for a player to rankup is 5 xp levels as deducted (as a sort of payment). If we wanted to let players keep their xp levels when ranking up, we could check how many xp levels they _have_ with `xp-levelh` (compare) instead of `xp-level` (deduct). Rankup will only take the given number of any requirement (`xp-level 5` here) away once a player successfully ranks up. We only used one requirement for this example, but you can have many different kinds of **[requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)** by following the above format.  
 
 That's our first rank in rankups.yml done, so let's use `/pru reload` to apply the changes.  
-**IMPORTANT:** If you use LuckPerms `displayname.<name>` feature, you should **use the display names for your groups instead of the literal group names** in rankups.yml lines like `rank:`, `next:`, `from:`, `to:`, etc.
+#### **IMPORTANT:** If you use LuckPerms `displayname.<name>` feature, you should **use the display names for your groups instead of the literal group names** in rankups.yml lines like `rank:`, `next:`, `from:`, `to:`, etc.
 
 [~We want the default rank people start in to be the beginner rank, so we're going to run the command:  
 `/lp group default setdisplayname beginner`
-Alternatively, you could use `rank: default` in the config and not set the display name. However, displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`.~ Deprecated Solution! Please see this instead!](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name)  
+Alternatively, you could use `rank: default` in the config and not set the display name. However, displaynames allow you to customize the group names like `rank: beginner` to show as `beginner` in `/ranks`, which looks a bit nicer than `default`.~ Deprecated Solution since 3.11! Please see this instead!](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name)  
 Refer to the **[LuckPerms Wiki](https://luckperms.net/wiki/Default-Groups)** pages for default groups , your group management plugin's instructions, or the **[Rankup Section](https://discord.gg/zbkbhBj)** of Okx's Discord Server for more information or support on group handling if you're a premium user.
 
-Assuming all users start with the 'default' group, anyone should be able to immediately see the rankup as incomplete!  
+Assuming all users start with the 'default' group, anyone should be able to immediately see the rankup as `Current` or in-progress!  
 Before trying to complete the rankup, let's create the group `member`, otherwise Rankup won't change the player's group from default:
 ```
 /lp creategroup member
@@ -159,8 +159,8 @@ beginner:
           &6Rankup to &b{RANK}
           &eCosts {AMOUNT xp-level} xp levels.
 ```  
-**NOTE:** the way `lore` is written has changed! Since we wanted 2 lines instead of one, we used **[multiline formatting](https://github.com/okx-code/Rankup3/wiki/FAQ#how-do-i-have-messages-multiple-lines-long)** which lets us add as many as we like, just be sure to properly _indent_ it as always.  
+#### **NOTE:** the way `lore` is written has changed! Since we wanted 2 lines instead of one, we used **[multiline formatting](https://github.com/okx-code/Rankup3/wiki/FAQ#how-do-i-have-messages-multiple-lines-long)** which lets us add as many as we like, just be sure to properly _indent_ it as always.  
 Save and run `/pru reload`, which is totally safe, and try `/rankup` again.  
 ![Now showing how much it costs](https://i.imgur.com/Fao0ueo.png)  
 This is much better!  
-That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files, check out the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)** below or on other pages here on the wiki.
+That just about covers all the basics of setting up Rankup. For more information, look at the comments in the configuration files, check out the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)** or look at other pages here on the wiki!
