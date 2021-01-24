@@ -33,7 +33,7 @@ heading: # "heading" is unusde and could be named differently
 ```
 Requirements are in the format `'requirement-name value'`.  
 Some requirements support sub-requirements, and can be used like `requirement-name sub-requirement value`.  
-For example: `mob-kills skeleton 100`.  
+For example: `'mob-kills skeleton 100'`.  
 
 Requirements may also be deductible, which means the player's parameters will be deducted upon completion.  
 All payable/deductible requirements may be made non-deductible by adding the letter *h* to the end of the requirement name.  
