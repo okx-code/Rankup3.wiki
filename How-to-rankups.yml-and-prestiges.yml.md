@@ -57,7 +57,7 @@ CommandsExample: # "heading:"
     - 'title {PLAYER} subtitle {"text":"Congratulations!","bold":true,"color":"aqua"}' # adds a subtitle to the player's screen
     - 'title {PLAYER} title {"text":"Rankup'd!","bold":true,"color":"light_purple"}' # adds a title to the player's screen
 ```  
-You may define as many commands as you like in the list. They support **all** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and PlaceholderAPI placeholders as well.
+You may define as many commands as you like in the list. They support **all** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) as well.
 ### 2. `display-name:`
 The `display-name:` provides the `{RANK_NAME}` and `{OLD_RANK_NAME}`. This is not to be confused with `{RANK}` and `{OLD_RANK}`. Specifically, the `display-name:` will provide the `{OLD_RANK_NAME}` placeholder to the `rank:` **being rankup'd from** and `{RANK_NAME}` will use the `display-name:` of the `next:` rank **being rankup'd to's** `display-name:`. If no `display-name:` is provided, it's respective `{OLD_RANK_NAME}` and `{RANK_NAME}` will default back to `{OLD_RANK}` and `{RANK}`.  
 `{RANK_NAME}` and `{OLD_RANK_NAME}` placeholders are not available in Prestiges, though `{OLD_RANK}` and `{RANK}` are.  
