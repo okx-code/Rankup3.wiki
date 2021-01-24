@@ -16,11 +16,7 @@
 > `Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
 Update your version of Rankup.
 ### Can I have a GUI for /ranks or /prestiges?
-> That is not possible with current Rankup releases. 
-> 
-> Ranks Gui (/ranksgui) is a planned feature only available in unstable/pre-release versions.
-> 
-> See the #rankup-pre-releases discord channel for more information about pre-releases if you are an Authenticated user from spigot.
+> Yes, with Rankup 3.10 or newer.
 
 ### How do I have messages multiple lines long?
 
