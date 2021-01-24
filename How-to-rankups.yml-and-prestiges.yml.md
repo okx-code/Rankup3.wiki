@@ -2,15 +2,15 @@
 ## Each `heading:` in rankups.yml defines a Rankup from the current `rank:` group to the `next:` group which has some `requirements:`.  
 ### These are the **4 required sections** in the rankups.yml file necessary for a Rankup to be considered valid individually.  
 ### 1. `heading:`
-Since you must name each heading to a rankup step to start a new rankup this is required.  
-The heading or "the name of the configuration section" is considered `completely unused` because it is never seen reproduced in any message text unless it's a console error. What you name the step is unimportant as long as it's unique from every other rankup step. If two headings have the same name, which one is selected may vary randomly.
+Since you must name each heading to start a new rankup/prestige this is required.  
+The heading or "the name of the configuration section" is considered `completely unused` because it is never seen reproduced in any message text unless it's a console error. What you name the step is unimportant as long as it's unique from every other heading. If two headings have the same name, which one is selected may vary randomly.
 It holds **all** of the subsections of each distinct rankup/prestige.  
 **An important note**: it can be named anything, not just "heading".  
 Examples throughout the wiki will change the name of this heading.  
 ### 2. `rank:`
-`rank:` defines the permission group a player must currently have to access this rankup, is mandatory in all Rankups **and Prestiges** except for the first prestige, and provides the placeholder `{RANK}`.
+`rank:` defines the permission group a player must currently have to access this rankup, is mandatory in all Rankups **and Prestiges** except for the first prestige, and provides the placeholder `{OLD_RANK}`.
 ### 3. `next:`
-`next:` defines the permission group a player will move to after completing the rankup, is mandatory in all Rankups **and Prestiges**, and provides the placeholder `{NEXT}`.
+`next:` defines the permission group a player will move to after completing the rankup, is mandatory in all Rankups **and Prestiges**, and provides the placeholder `{RANK}`.
 
 The groups specified in `rank:` and `next:` should be identical to the name of the groups provided to Vault by your permission manager (like LuckPerms). If using a luckperms `displayname.<name>` node the name used should be the one specified (`<name>` not `displayname.<name>`) exactly (case-sensitive) instead of the group's name (like luckperms' `default`). This means they should be text (alpha-numeric with no special symbols nor unicode).  
 
