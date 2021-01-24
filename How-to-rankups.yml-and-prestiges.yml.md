@@ -2,7 +2,8 @@
 ## Each `heading:` in rankups.yml defines a Rankup from the current `rank:` group to the `next:` group which has some `requirements:`.  
 ### These are the **4 required sections** in the rankups.yml file necessary for a Rankup to be considered valid individually.  
 ### 1. `heading:`
-The heading or "the name of the configuration section" is considered `completely unused` but is **required** for each rankup/prestige you create.  
+Since you must name each heading to a rankup step to start a new rankup this is required.  
+The heading or "the name of the configuration section" is considered `completely unused` because it is never seen reproduced in any message text unless it's a console error. What you name the step is unimportant as long as it's unique from every other rankup step. If two headings have the same name, which one is selected may vary randomly.
 It holds **all** of the subsections of each distinct rankup/prestige.  
 **An important note**: it can be named anything, not just "heading".  
 Examples throughout the wiki will change the name of this heading.  
