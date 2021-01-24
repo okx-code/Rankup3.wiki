@@ -71,7 +71,7 @@ Let's say you **don't have** the xp levels needed. It will say in chat:
 You might think something went wrong, but that's not the case! This is the default message when you don't match the requirements for a rankup step.
 
 So you have 2 options:
-1. Edit the `locale` for your language of choice. We will be using `en.yml`. Editing the locale is more advanced as it will require more planning. See the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)** section for more information on changing messages to affect **all rankups**.
+1. Edit the `locale` for your language of choice. We will be using `en.yml`. Editing the locale is more advanced as it will require more planning. See the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)** section for more information on changing messages to affect **all rankups**.
 
 or
 
@@ -80,7 +80,7 @@ or
 
 Lets change our default messages!
 
-We will demonstrate both option 1. and 2., but option 1. is explored at length in the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#advanced-example)**.
+We will demonstrate both option 1. and 2., but option 1. is explored at length in the **[Advanced Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)**.
 
 Alright, option 1:
 
