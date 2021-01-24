@@ -75,7 +75,7 @@ member:
 
 # How to `Prestiges`
 ## Each `heading:` in prestiges.yml defines a Prestige from the current `rank:` group to the `next:` group, transitionary `from:` group `to:` group sections, and some `requirements:`.  
-### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) are similar to Rankups but require 1 to 2 more headings than our minimal Rankup example.  
+### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) are similar to Rankups but require 1 to 2 more headings than [the minimal Rankup example](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#4-requirements).  
 ## On `from:` and `to:`  
 The `from:` and `to:` sections are only used in prestiges.  
 If you have group-based rankup disabled ([`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43)), these options are not mandatory and will do nothing if used.  
