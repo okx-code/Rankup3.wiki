@@ -62,7 +62,7 @@ You may define as many commands as you like in the list. They support **all** [c
 The `display-name:` provides the `{RANK_NAME}` and `{OLD_RANK_NAME}`. This is not to be confused with `{RANK}` and `{OLD_RANK}`. Specifically, the `display-name:` will provide the `{OLD_RANK_NAME}` placeholder to the `rank:` **being rankup'd from** and `{RANK_NAME}` will use the `display-name:` of the `next:` rank **being rankup'd to's** `display-name:`. If no `display-name:` is provided, it's respective `{OLD_RANK_NAME}` and `{RANK_NAME}` will default back to `{OLD_RANK}` and `{RANK}`.  
 `{RANK_NAME}` and `{OLD_RANK_NAME}` placeholders are not available in Prestiges, though `{OLD_RANK}` and `{RANK}` are.  
 ### 3. `rankup:`  
-`rankup:` This section follows the same structure of the section by the same name in the locale and allows you to create custom messages for each rankup separate from the locale. All message fields accept [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) placeholders! `rankup:` is not available in prestiges.  
+`rankup:` This section follows the same structure of the section by the same name in the locale and allows you to create custom messages for each rankup separate from the locale. All message fields accept [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)! `rankup:` is not available in prestiges.  
 ```yaml
 member:
   rank: 'guest'
