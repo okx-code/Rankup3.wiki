@@ -19,11 +19,11 @@ If you are using [`permission-rankup: true`](https://github.com/okx-code/Rankup3
 The `requirements:` section defines a list of required parameters the player needs to satify in order to move up the ladder (Rankup or Prestige) from *rank* to *next*.  
 The list of requirements can be disabled with `requirements: []`.  
 A requirement in the list can be any one or more from [The List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).  
-An example of the minimum required fields with a default config.yml and non-empty requirements:
+#### An example of the minimum required fields with a default config.yml and non-empty requirements:
 
 ```yaml
 # text following a "# " is a comment in yaml
-heading: # "heading" is unusde and could be named differently
+heading: # "heading" is unused and could be named differently
   rank: first # the permission group required-to and removed-post completion
   next: last # the permission group assigned on completion
   requirements: # things other than `rank:` required for completion
@@ -40,7 +40,7 @@ For example: `money` deducts the subsequent amount while `moneyh` only checks th
 # Optionals
 ## You may also add the following sections to enable further features:
 ### 1. `commands:`
-`commands:` follows the format of `requirements:`. Each command listed is executed in-order after successfully meeting the requirements, executing `/rankup`, and confirming the rankup (default config option). Commands do not require a preceding `/` to execute. `commands:` is also available in Prestiges.  
+`commands:` follows the format of `requirements:`. Each command listed is executed in-order after successfully meeting the requirements, executing `/rankup`, and [confirming the rankup](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L47). Commands do not require a preceding `/` to execute. `commands:` is also available in Prestiges.  
 ```yaml
 CommandsExample: # "heading:"
   rank: 'A'
@@ -56,7 +56,7 @@ CommandsExample: # "heading:"
 ```  
 You may define as many commands as you like in the list. They support **all** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) as well.
 ### 2. `display-name:`
-The `display-name:` provides the `{RANK_NAME}` and `{OLD_RANK_NAME}`. This is not to be confused with `{RANK}` and `{OLD_RANK}`. Specifically, the `display-name:` will provide the `{OLD_RANK_NAME}` placeholder to the `rank:` **being rankup'd from** and `{RANK_NAME}` will use the `display-name:` of the `next:` rank **being rankup'd to's** `display-name:`. If no `display-name:` is provided, its respective `{OLD_RANK_NAME}` and `{RANK_NAME}` will default back to `{OLD_RANK}` and `{RANK}`.  
+The `display-name:` provides the `{RANK_NAME}` and `{OLD_RANK_NAME}`. This is not to be confused with `{RANK}` and `{OLD_RANK}`. Specifically, the `display-name:` will provide the `{OLD_RANK_NAME}` placeholder to the `rank:` **being rankup'd from** and `{RANK_NAME}` will use the `display-name:` of the `next:` rank **being rankup'd to's** `display-name:`. In either case, if no `display-name:` is provided its respective `{OLD_RANK_NAME}` and `{RANK_NAME}` will default back to `{OLD_RANK}` and `{RANK}`.  
 `{RANK_NAME}` and `{OLD_RANK_NAME}` placeholders are not available in Prestiges, though `{OLD_RANK}` and `{RANK}` are.  
 ### 3. `rankup:`  
 `rankup:` This section follows the same structure of the section by the same name in the locale and allows you to create custom messages for each rankup separate from the locale. All message fields accept [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)! `rankup:` is not available in prestiges.  
@@ -72,7 +72,7 @@ member:
 
 # How to `Prestiges`
 ## Each `heading:` in prestiges.yml defines a Prestige from the current `rank:` group to the `next:` group, transitionary `from:` group `to:` group sections, and some `requirements:`.  
-### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) are similar to Rankups but require 1 to 2 more headings than [the minimal Rankup example](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#4-requirements).  
+### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) are similar to Rankups but require 1 to 2 more headings than [the minimal Rankup example](#an-example-of-the-minimum-required-fields-with-a-default-configyml-and-non-empty-requirements).  
 ## On `from:` and `to:`  
 The `from:` and `to:` sections are only used in prestiges.  
 If you have group-based rankup disabled ([`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43)), these options are not mandatory and will do nothing if used.  
