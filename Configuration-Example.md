@@ -159,7 +159,7 @@ beginner:
           &6Rankup to &b{RANK}
           &eCosts {AMOUNT xp-level} xp levels.
 ```  
-#### **NOTE:** the way `lore` is written has changed! Since we wanted 2 lines instead of one, we used **[multiline formatting](https://github.com/okx-code/Rankup3/wiki/FAQ#how-do-i-have-messages-multiple-lines-long)** which lets us add as many as we like, just be sure to properly _indent_ it as always.  
+#### **NOTE:** the way `lore` is written has changed! Since we wanted 2 lines instead of one, we used **[multiline formatting](https://github.com/okx-code/Rankup3/wiki/FAQ#how-do-i-write-multi-line-messages)** which lets us add as many as we like, just be sure to properly _indent_ it as always.  
 Save and run `/pru reload`, which is totally safe, and try `/rankup` again.  
 ![Now showing how much it costs](https://i.imgur.com/Fao0ueo.png)  
 This is much better!  
