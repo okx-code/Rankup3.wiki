@@ -3,13 +3,13 @@
 ### Do I need to add a command to manually change a player's group?
 > No, Rankup automatically changes a player's groups when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
 ### Does this clear a player's other groups or just change their rankup group?
-> Rankup only changes the groups specified by the given rankup step in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml).
-### When I /rankup, I don't get any rank?
-> Make sure the group you want to rankup to actually exists in your group management plugin and has the same name.
-### When I /rankup, my rank doesn't change?
-> This is a known issue if using GroupManager. GroupManager does not support Vault correctly, as it has not been updated since 1.7.
-> 
-> Otherwise, verify your groups are named identically to the rankup step's [`rank:`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/rankups.yml#L12) and [`next:`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/rankups.yml#L14) in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml).
+> Rankup only changes the groups specified by the given rankup step in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml) when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
+### When I /rankup and/or /prestige, I don't get any rank or prestige. What do I do?
+> This is a known issue if using GroupManager. GroupManager does not support Vault correctly, as it has not been updated since 1.7.  
+> If you are on any permission manager not supported by Vault, like GroupManager or PermissionsEx, there are steps to [migrate to LuckPerms, the permissions plugin used in this wiki's example configurations, here](https://luckperms.net/wiki/Migration).  
+### When I /rankup and/or /prestige, my rank/prestige doesn't change. What do I do?
+> Make sure the group you want to rankup to actually exists in your Vault-Compatible group management plugin and has the same name.
+> Otherwise, verify your groups are named identically to the rankup step's [`rank:`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/rankups.yml#L12) and [`next:`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/rankups.yml#L14) in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml). If the error occurs with `/prestige`, also check that prestiges have [been enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21).
 ### What Rankup version do I need for Minecraft version 1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
 > The latest Rankup version supports all Minecraft versions.
 ### I'm getting a PlaceholderAPI error:
@@ -18,18 +18,32 @@ Update your version of Rankup.
 ### Can I have a GUI for /ranks or /prestiges?
 > Yes, with Rankup 3.10 or newer.
 
-### How do I have messages multiple lines long?
+### How do I write multi-line messages?
 
 > https://yaml-multiline.info/
 >
 > tl;dr
+> use either |- and newlines or double quotes and \n
+##### Example Block Style with |-
 ```yaml
 message: |-
   firstline
   secondline
 ```
+> will appear in chat as  
+```
+firstline
+secondline
+```  
+#### OR  
+##### Example Double Quoted Style with \n  
+```yaml
+message: "firstline\nsecondline"
+```
 > will appear in chat as
 ```
 firstline
 secondline
-```
+```  
+Of these two, the first is recommended by Okx.  
+The other newline behaviour options detailed in https://yaml-multiline.info/ are not recommended for beginners and are not included in default configurations.
