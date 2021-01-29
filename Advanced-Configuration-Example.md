@@ -1,9 +1,10 @@
 ## Back to Basics
 If you've followed the Configuration Example, you should now know how to make ranks and use the commands in Rankup3.
 You should
-1. Have met **[The Basics](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#the-basics)**
-2. Know how **[To Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)**
-3. Have made and configured **[A Rankup](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)**
+1. Know the **[Sections](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml)**
+2. Have met **[The Basics](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#the-basics)**
+3. Know how **[To Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)**
+4. Have made **[A Rankup](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)**
 ## What More?
 Now that you know what is required for the plugin to work as intended, it's time to use the plugin to actually solve some problem for you;
 
@@ -13,21 +14,16 @@ This is the page where you'll find answers to specific questions about configuri
 
 ## Who's that {RANK}!
 
-Customizing your ranks and their appearance in-game has gotten refined and improved within Rankup3's ``/ranks`` interface options: either text or GUI.
-
-Since version 3.10, ranks can be displayed in an Inventory style GUI (previously only text and commands or text and confirmation GUI).
-
-Since version 3.11, ranks have optional ``display-name:`` overrides usable in both text and GUI interface options.
-
-In **[Your First Rank](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)** you may have named your ranks exactly how you wanted them, but been unable to apply formatting or color codes directly. The rank ``display-name:`` feature is where you can do so and is recommended for providing a unique appearance to ranks, separate from your group/permission manager. This feature does not require a toggle in the configuration to be activated. Instead, you may simply add display-names to your ranks in the rankups.yml and use the {RANK_NAME} placeholder to acquire them in your messages and GUIs. Your last rankup, however, will need a displayname [in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96). Any ranks that do not have a displayname provided for the {RANK_NAME} placeholder will default back to their {RANK}. 
-
-Unlike Ranks, Prestiges do not currently support display-names or the GUI list features.
+### Customizing your ranks and their appearance in-game has gotten refined and improved within Rankup3's ``/ranks`` interface options: Either Text Or GUI.
+#### Since version 3.10, ranks can be displayed in an Inventory style GUI (previously only text and commands or text and confirmation GUI).  
+#### Since version 3.11, ranks have optional ``display-name:`` overrides usable in both text and GUI interface options. 
+##### Unlike Ranks, Prestiges do not currently support display-names or the GUI list features, though [display-name placeholders like `{RANK_NAME}` will use their described default value](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name).
 
 ***
 
 ## How to implement CUSTOM requirements.
 
-> Need more customisation? If you can write Java, see [Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
+> Need more customization? If you can write Java, see [Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
 
 **IMPORTANT:** Make sure the plugin you want to use supports **PlaceholderAPI** (PAPI), if it doesn't you won't be able to use it.
 
