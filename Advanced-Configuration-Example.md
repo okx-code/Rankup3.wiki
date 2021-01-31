@@ -177,15 +177,15 @@ rankName:
       &cto rankup from &7&l%rankup_current_rank%&r&c to &e&l%rankup_next_rank%&r&c!
       &4&m+                                       +
 ```
-### Progress bars with placeholders.
+### Progress Bars with Placeholders.
 External requirements require a different approach.
 
 `%progress_bar_{FreeRPG_globalLevel}_c:&d|_p:&d|_r:&3|_l:20_m:25000_fullbar:&a&lCompleted!%`
 
-As you can see, instead of using the `{PERCENT_DONE <requirement>}`, you just use the actual placeholder but with `{}` instead of `%%`.  
-Then for the `m:` (maximum) part of the Progress placeholder you put the same number you used for the placeholder requirement.
+Instead of using the `{PERCENT_DONE <requirement>}` provided by Rankup, simply use the PAPI placeholder wrapped with `{}` instead of `%%`.  
+Then for the `m:` (maximum) of the Progress placeholder, use the same number as in the `requirements:` listed in the corresponding Rankup.
 
-###### Example:
+###### Example Bars with Placeholders:
 ```yaml
 rankName:
   rank: 'currentRank'
@@ -200,13 +200,13 @@ rankName:
       &cto rankup from &7&l%rankup_current_rank%&r&c to &e&l%rankup_next_rank%&c!
       &4&m+                                       +
 ```
-### Progress bars with sub-requirements.
-For requirements with sub-requirements simply specify in the Rankup placeholder itself like so:  
+### Progress Bars with Sub-Requirements.
+For requirements with sub-requirements, use the Rankup placeholder itself like so:  
 
 `%progress_bar_{PERCENT_DONE mob-kills#ENDER_DRAGON}_c:&d|_p:&d|_r:&3|_l:20_m:100_fullbar:&a&lCompleted!%`  
 
-In this case, the requirement is to kill ender dragons. The amount doesn't matter as it is a percentage.  
-###### Example:
+In this case, the requirement is to kill ender dragons. [Unlike previously with `m:`, the maximum amount doesn't matter as it is a percentage](https://github.com/aBooDyy/Progress-Expansion#m).  
+###### Example Bars with Sub Requirements
 ```yaml
 rankName:
   rank: 'currentRank'
