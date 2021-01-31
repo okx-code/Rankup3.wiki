@@ -206,7 +206,7 @@ For requirements with sub-requirements, use the Rankup placeholder itself like s
 `%progress_bar_{PERCENT_DONE mob-kills#ENDER_DRAGON}_c:&d|_p:&d|_r:&3|_l:20_m:100_fullbar:&a&lCompleted!%`  
 
 In this case, the requirement is to kill ender dragons. [Unlike previously with `m:`, the maximum amount doesn't matter as it is a percentage](https://github.com/aBooDyy/Progress-Expansion#m).  
-###### Example Bars with Sub Requirements
+###### Example Bars with Sub Requirements:
 ```yaml
 rankName:
   rank: 'currentRank'
