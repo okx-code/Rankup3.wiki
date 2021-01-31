@@ -156,9 +156,9 @@ I will not explain how to make your own progress bar. Instead, I will provide yo
 - You can't use decimals.
 - As long as you use percentages, the maximum should always be `100`.
 - Placeholder (external) requirements require a different usage.
-  - Explanation.
+  - [Explanation.](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#progress-bars-with-placeholders)
 - Rankup requirements that require sub-requirements will need their sub-requirements specified.
-  - Explanation.
+  - [Explanation.](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#progress-bars-with-sub-requirements)
 
 This configuration below is the exact one used which you see in the image above.
 ```yaml
