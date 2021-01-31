@@ -15,7 +15,7 @@
   - [Deciding on Options](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#deciding-on-options)
   - [Confirmation GUI](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#confirmation-gui)
 
-### [Advanced Configuration Example](https://github.com/flurbudurbur/Rankup3/wiki/Advanced-Configuration-Example)
+### [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
 -  [How to implement CUSTOM requirements](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
 -  [How to add lore to the ranksGUI](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
 
