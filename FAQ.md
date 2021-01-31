@@ -1,5 +1,8 @@
 ### Could you show me an example config?
 > [You can see the default config here.](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)
+### When I /rankup it still says `You need {MONEY} money to rankup.`
+> You read about why this message is displayed in [this section of the Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank).  
+> You can find the ways to change this message in [the following section of the Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#deciding-on-options).
 ### Do I need to add a command to manually change a player's group?
 > No, Rankup automatically changes a player's groups when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
 ### Does this clear a player's other groups or just change their rankup group?
