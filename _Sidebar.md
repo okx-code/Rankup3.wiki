@@ -19,6 +19,7 @@
 -  [How to implement CUSTOM requirements](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
 -  [How to add lore to the ranksGUI](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
 -  [Progress Bars](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#progress-bars)
+-  [Who's That `{RANK}`](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#whos-that-rank)
 
 ### [List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 - [Sub-requirements in Placeholders](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#how-to-specify-sub-requirements-in-placeholders)
