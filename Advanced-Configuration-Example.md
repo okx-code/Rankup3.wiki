@@ -233,7 +233,7 @@ If you have rules or a terms of service or any other kind of introductory requir
 #### Since version 3.10, ranks can be displayed in an Inventory style GUI (previously only text and commands or text and confirmation GUI).  
 #### Since version 3.11, ranks have optional ``display-name:`` overrides usable in both text and GUI interface options. 
 ##### Unlike Ranks, Prestiges do not currently support display-names or the GUI list features, though [display-name placeholders like `{RANK_NAME}` will use their described default value](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name).
-# Execute Commands When Ranking Up.
+# How To Execute Commands Upon a Rankup.
 To execute commands upon a **successful** Rankup, you simply need to add one section to each Rankup.
 
 You can add as many commands as you want, and from any plugin you want.
