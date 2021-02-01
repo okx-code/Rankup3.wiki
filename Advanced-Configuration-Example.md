@@ -6,18 +6,9 @@ You should
 3. Know how **[To Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)**
 4. Have made **[A Rankup](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)**
 ## What More?
-Now that you know what is required for the plugin to work as intended, it's time to use the plugin to actually solve some problem for you;
-
-What do you want the plugin to actually do?
-
+Now that you know what is required for the plugin to work as intended, it's time to use the plugin to actually solve some problem for you;  
+What do you want the plugin to actually do?  
 This is the page where you'll find answers to specific questions about configuring ranks, prestiges, their text, and GUIs.
-
-## Who's that {RANK}!
-
-### Customizing your ranks and their appearance in-game has gotten refined and improved within Rankup3's ``/ranks`` interface options: Either Text Or GUI.
-#### Since version 3.10, ranks can be displayed in an Inventory style GUI (previously only text and commands or text and confirmation GUI).  
-#### Since version 3.11, ranks have optional ``display-name:`` overrides usable in both text and GUI interface options. 
-##### Unlike Ranks, Prestiges do not currently support display-names or the GUI list features, though [display-name placeholders like `{RANK_NAME}` will use their described default value](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name).
 
 ***
 
@@ -27,8 +18,7 @@ This is the page where you'll find answers to specific questions about configuri
 
 **IMPORTANT:** Make sure the plugin you want to use supports **PlaceholderAPI** (PAPI), if it doesn't you won't be able to use it.
 
-First of all, you'll need a placeholder. It needs to output a **raw number**. That means that there can't be any periods/dots or comma's mixed in there.
-
+First of all, you'll need a placeholder. It needs to output a **raw number**. That means that there can't be any periods/dots or comma's mixed in there.  
 For example, if the placeholder outputs it like this it won't work:
 
 `1000 = 1,000 or 1000.00`
@@ -52,19 +42,14 @@ __Important things to note:__
 ### Operations
 All of the following operations will be explained assuming the syntax above is used.
 
-`>` greater than
+`>` greater than  
+`<` smaller than  
+`>=` equal to or greater than (**recommended**)  
+`<=` smaller or equal to  
+`=` equal to/matches  
+`==` exact match (not recommended)  
 
-`<` smaller than
-
-`>=` equal to or greater than (**recommended**)
-
-`<=` smaller or equal to
-
-`=` equal to/matches
-
-`==` exact match (not recommended)
-
-An example:
+##### An Example Operation:
 ```yaml
 RankName:
   rank: 'currentRank'
@@ -73,14 +58,11 @@ RankName:
     - 'placeholder %statistic_hours_since_death% >= 5'
 ```
 ***
+# Adding Lore to `ranksgui:`
 
-# How to add lore to the ranksgui
-
-![](https://i.imgur.com/rlLlcrp.png)
-
-To understand the `offset` in the following explanation, I've posted the image above showing which number refers to what inventory slot.
-
-`offset` will begin on the slot/number you specify.
+![](https://i.imgur.com/rlLlcrp.png)  
+To understand the `offset` in the following explanation, I've posted the image above showing which number refers to what inventory slot.  
+`offset` increments the position ranks will begin at on the slot/number you specify.
 
 ### 1. In the `locale`
 Go to your **translation file** (`en.yml` by default) and scroll down to `line 41` and under each section (`complete`, `current` and `incomplete`) add under `name` **on the same level of indentation** the text `lore:`
@@ -142,7 +124,7 @@ RankName:
 ```
 ### Customize your Ranksgui!
 - Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. materials must match the **[Spigot ENUM](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)**
-
+***
 # Progress Bars
 ![](https://i.imgur.com/LcHp0Mx.png)
 
@@ -221,3 +203,34 @@ rankName:
       &cto rankup from &7&l%rankup_current_rank%&r&c to &e&l%rankup_next_rank%&c!
       &4&m+                                       +
 ```
+*** 
+## Who's that {RANK}!
+#### You've got your ranks, prestiges, and are able to rankup in testing but don't know how your players will be able to get a rank AND prestige permission group.
+#### This section will detail exactly how to get rankless players not only into a rank, but also a prestige without `commands:`.
+###### This setup is extremely specific and for advanced users and niche scenarios only. When setup incorrectly, it may require manual correction of any affected users' groups.
+### Making A Zero Prestige to Escape from Rankless/Prestigeless without `commands:`
+If your prefix, permissions, or another plugin setup requires your players to have multiple groups or be on several tracks at once in order to function optimally, this method will allow you to give players two starting groups without using LuckPerms' [default assignments extension](https://luckperms.net/wiki/Extensions#extension-default-assignments) [(see also this page for reasons why not to use it)](https://luckperms.net/wiki/Default-Groups#configure-default-assignments) or `commands:`.  
+Using the lack of a `rank:` and the sole requirement being a single group from your permission group, you can create a system to grant 2 distinct permission groups in your vault compatible permission plugin of choice (like LuckPerms). The Zero-ith or first prestige is unique from any rankup or later prestiges because it can assign two groups while requiring only 1. This section is entirely dedicated to the importance of this distinction as it allows for unique, likely unintended, customization options.
+###### Commandless Escape From Rankless Example:
+```yaml
+Commandless-escapeFrom-Rankless:
+  from: 'default'   # for truly NO requirements
+  to: 'rank0'       # you could replace the
+  next: 'prestige0' # subsequent lines (5-6)
+  requirements:     # with "requirements: []"
+    - 'playtime-minutes 2'
+```
+##### Commandless Escape From Rankless In Action
+If you have rules or a terms of service or any other kind of introductory requirements for players joining your server, this option is especially useful in combination with an alias for `/prestige`, like `/iagree`, `/yestorules`, etc.  
+By requiring a user to take the 0th prestige in order to get a permission group, you can setup a system to require new players to `/agree` to the server's rules and click an item in the confirmation `gui:` before, for example building, leaving a spawn region defined in worldguard, or generally progressing through any another plugin that has permissions. 
+### Relevant Necessary Information to Understand `Commandless-escapeFrom-Rankless:`
+1. [heading](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#1-heading)
+2. [from](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#on-from-and-to)
+3. [to](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#on-from-and-to)
+4. [next](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#3-next)
+*** 
+# End-User Version Notes
+#### Customizing your ranks and their appearance in-game has gotten refined and improved within Rankup3's ``/ranks`` interface options: Either Text Or GUI.
+#### Since version 3.10, ranks can be displayed in an Inventory style GUI (previously only text and commands or text and confirmation GUI).  
+#### Since version 3.11, ranks have optional ``display-name:`` overrides usable in both text and GUI interface options. 
+##### Unlike Ranks, Prestiges do not currently support display-names or the GUI list features, though [display-name placeholders like `{RANK_NAME}` will use their described default value](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name).
