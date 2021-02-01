@@ -125,23 +125,25 @@ That looks much better! Now let's try giving ourselves the 5 xp levels and ranki
 ## Confirmation GUI
 Hmm, we hover over the emerald block and it says "Confirm. Rankup to member", but it doesn't say anything about needing the xp levels. Let's do something about that!  
 ![Confirm. Rankup to member.](https://i.imgur.com/US7layr.png)  
-Go back to locale/en.yml and find the `gui:` section under `rankup:`. Watch out that you're not using the `prestige:` section for this Rankup! (or using `rankup:` in a Prestige). Using the wrong header won't have any impact on printed messages but that's exactly the problem. Use the `rankup:` to follow along, as we'll be using that one for this first Rankup. You can see here it has what we see in the image above:  
+Go back to locale/en.yml and find the `gui:` section under `rankup:`. Watch out that you're not using the `prestige:` section for this Rankup! (or using `rankup:` in a Prestige). Using the wrong header won't have any impact on printed messages but that's exactly the problem. Use the `rankup:` to follow along, as we'll be using that one for this first Rankup. 
+### The `rankup:` settings used in the image above:  
 ```yaml
   rankup:
-    material: EMERALD_BLOCK
-    # index can be separated by spaces to show in multiple groups
-    # for example: 0-3 9-12 18-21
-    # you can also just use a single number instead of a range.
-    index: 0-3
-    name: '&a&lConfirm'
-    # lore is optional
-    lore: '&6Rankup to &b{RANK}'
+    gui:
+      material: EMERALD_BLOCK
+      # index can be separated by spaces to show in multiple groups
+      # for example: 0-3 9-12 18-21
+      # you can also just use a single number instead of a range.
+      index: 0-3
+      name: '&a&lConfirm'
+      # lore is optional
+      lore: '&6Rankup to &b{RANK}'
 ```
 The `index` might look confusing so use this to get an idea!  
 The `index` starts at 0 and goes to 8, as you can see in the image below.  
 ![index for ease of access](https://i.imgur.com/ObvOjki.png)  
 We're going to change the lore to tell players how many xp levels they need for this rankup specifically. We could do it in the `locale`, but it would apply to all ranks, which may not match the same requirements.  
-Modify your rankups.yml like so:  
+#### Modify your rankups.yml like so:  
 ```yaml
 beginner:
   rank: beginner
