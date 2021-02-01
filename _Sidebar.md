@@ -16,10 +16,11 @@
   - [Confirmation GUI](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#confirmation-gui)
 
 ### [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
--  [How to implement CUSTOM requirements](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
--  [How to add lore to the ranksGUI](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
--  [Progress Bars](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#progress-bars)
--  [Who's That `{RANK}`](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#whos-that-rank)
+- [How to implement CUSTOM requirements](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
+- [How to add lore to the ranksGUI](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
+- [Progress Bars](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#progress-bars)
+- [Who's That `{RANK}`](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#whos-that-rank)
+- [Execute Commands When Ranking Up](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#execute-commands-when-ranking-up)
 
 ### [List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements)
 - [Sub-requirements in Placeholders](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#how-to-specify-sub-requirements-in-placeholders)
