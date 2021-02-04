@@ -77,15 +77,17 @@ It should look like this:
     complete:
       material: GREEN_STAINED_GLASS_PANE
       name: "&aRank &7{RANK} &a(completed)"
-      lore:
+      lore: "Very Lore"
     current:
       material: ORANGE_STAINED_GLASS_PANE
       name: "&dRankup to &7{RANK}"
-      lore:
+      lore: "Much\nLore"
     incomplete:
       material: RED_STAINED_GLASS_PANE
       name: "&cRank &7{RANK} &c(requires rankup)"
-      lore:
+      lore: |-
+        Wow
+        Lore
     fill:
       material: BLACK_STAINED_GLASS_PANE
       name: ' '
@@ -109,15 +111,17 @@ RankName:
       complete:
         material: GREEN_STAINED_GLASS_PANE
         name: "&aRank &7{RANK} &a(completed)"
-        lore:
+        lore: "Very Lore"
       current:
         material: ORANGE_STAINED_GLASS_PANE
         name: "&dRankup to &7{RANK}"
-        lore:
+        lore: "Much\nLore"
       incomplete:
         material: RED_STAINED_GLASS_PANE
         name: "&cRank &7{RANK} &c(requires rankup)"
-        lore:
+        lore: |-
+          Wow
+          Lore
       fill:
         material: BLACK_STAINED_GLASS_PANE
         name: ' '
