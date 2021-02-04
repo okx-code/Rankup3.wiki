@@ -1,5 +1,13 @@
-### Could you show me an example config?
+### Where should I start using this plugin?
+> [Try the step by step configuration examples!](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
+### Where can I find the latest default files for updating?
 > [You can see the default config here.](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)
+### Where are a players' rankups stored in Rankup?
+> Rankup doesn't save them! Instead, your permission plugin stores a player's group information and provides it to Vault.  
+> Rankup uses what's provided to Vault to place a player on the ladder if possible. (example: a player's primary-group in LP)
+### What should I save when migrating to a new host?
+> When migrating, first you should make a copy of all the files in your `/plugins/rankup` directory to use on the new host.  
+> Then use the migration information included with your permission plugin to maintain players' rankups on the new host.
 ### When I /rankup it still says `You need {MONEY} money to rankup.`
 > You can read about why this message is displayed in [this section of the Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank).  
 > You can read about how to change the message's contents in [this section of the Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#deciding-on-options).
