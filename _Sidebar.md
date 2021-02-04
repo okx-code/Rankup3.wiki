@@ -17,7 +17,7 @@
 
 ### [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
 -  [How to implement CUSTOM requirements](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
--  [How to add lore to the ranksGUI](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-add-lore-to-the-ranksgui)
+-  [Adding lore to `ranksgui:`](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#adding-lore-to-ranksgui)
 -  [Progress Bars](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#progress-bars)
 -  [Who's That `{RANK}`](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#whos-that-rank)
 
