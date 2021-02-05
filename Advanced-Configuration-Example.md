@@ -61,8 +61,7 @@ RankName:
 # Adding Lore to `ranksgui:`
 
 ![](https://i.imgur.com/rlLlcrp.png)  
-To understand the `offset` in the following explanation, I've posted the image above showing which number refers to what inventory slot.  
-`offset` increments the position ranks will begin at on the slot/number you specify.
+`offset` increments the position ranks will begin at. The above image indicates what slot rankup will start from corresponding to the number you specify. For example: `offset: 10` will make rankup start ranks at the slot with 10 in the image above. Numbers outside the above range will cause errors.  
 
 ### 1. In the `locale`
 Go to your **translation file** (`en.yml` by default) and scroll down to `line 41` and under each section (`complete`, `current` and `incomplete`) add under `name` **on the same level of indentation** the text `lore:`
