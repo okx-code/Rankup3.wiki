@@ -12,7 +12,8 @@ Examples throughout the wiki will change the name of this heading.
 ### 3. `next:`
 `next:` defines the permission group a player will move to after completing the rankup, is mandatory in all Rankups **and Prestiges**, and provides the placeholder `{RANK}`.
 
-The groups specified in `rank:` and `next:` should be identical to the name of the groups provided to Vault by your permission manager (like LuckPerms). If using a luckperms `displayname.<name>` node the name used should be the one specified (`<name>` not `displayname.<name>`) exactly (case-sensitive) instead of the group's name (like luckperms' `default`). This means they should be text (alpha-numeric with no special symbols nor unicode).  
+The permission groups specified in `rank:` and `next:` should all use the name of the groups provided to Vault by your permission manager. For example, in LuckPerms the `'<name>'` of the group's `displayname.<name>` should be used in place of its internal name unless the display name/node isn't present.  
+Do **NOT** `rank: 'displayname.<name>'`. Use only the `'<name>'` exactly (case-sensitive) instead of the group's name (like the luckperms `default` group). This means they should be text (alpha-numeric with no special symbols nor unicode). 
 
 If you are using [`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) you should still avoid special symbols and/or unicode in these fields, as they may interfere with other plugins using vault.
 ### 4. `requirements:`
@@ -75,10 +76,12 @@ member:
 ## Each `heading:` in prestiges.yml defines a Prestige from the current `rank:` group to the `next:` group, transitionary `from:` group `to:` group sections, and some `requirements:`.  
 ### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) are similar to Rankups but require 1 to 2 more headings than [the minimal Rankup example](#an-example-of-the-minimum-required-fields-with-a-default-configyml-and-non-empty-requirements).  
 ## On `from:` and `to:`  
-The `from:` and `to:` sections are only used in prestiges.  
 If you have group-based rankup disabled ([`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43)), these options are not mandatory and will do nothing if used.  
+The `from:` and `to:` sections are only used in prestiges.  
 `from:` defines the group on the Rankup ladder a player needs to prestige at.  
 `to:` defines the group on the Rankup ladder a player is moved to on completion.  
+The permission groups specified in `to:` and `from:` should all use the name of the groups provided to Vault by your permission manager. For example, in LuckPerms the `<name>` of the group's `displayname.<name>` should be used in place of its internal name unless the display name/node isn't present.  
+Do **NOT** `to: 'displayname.<name>'`. Use only the `'<name>'` exactly (case-sensitive) instead of the group's name (like the luckperms `default` group). This means they should be text (alpha-numeric with no special symbols nor unicode).
 ```yaml
 first: # heading:
   from: 'B' # the required and removed on completion permission group
