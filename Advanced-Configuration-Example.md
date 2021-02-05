@@ -58,9 +58,6 @@ RankName:
     - 'placeholder %statistic_hours_since_death% >= 5'
 ```
 ***
-# Gui Offset Explanation  
-![](https://i.imgur.com/rlLlcrp.png)  
-`offset` increments the position ranks will begin at. The above image indicates what slot rankup will start from corresponding to the number you specify. For example: `offset: 10` will make rankup start ranks at the slot with 10 in the image above. Numbers outside the above range will cause errors.  
 # Adding Lore to `ranksgui:`  
 ### 1. In the `locale`
 Go to your **translation file** (`en.yml` by default) and scroll down to `line 41` and under each section (`complete`, `current` and `incomplete`) add under `name` **on the same level of indentation** the text `lore:`
@@ -126,6 +123,11 @@ RankName:
 ```
 ### Customize your Ranksgui!
 - Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. materials must match the **[Spigot ENUM](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)**
+***
+# Gui Offset Explanation  
+![](https://i.imgur.com/rlLlcrp.png)  
+`offset` increments the position ranks will begin at. The above image indicates what slot rankup will start from corresponding to the number you specify.  
+`offset: 10`, for example, will make rankup start displaying ranks at the slot with 10 in the image above. Numbers outside the above range will cause errors.  
 ***
 # Progress Bars
 ![](https://i.imgur.com/LcHp0Mx.png)
