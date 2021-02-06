@@ -65,7 +65,7 @@ The rankup `display-name:` feature is where you can do so and is recommended for
 `display-name:` more specifically provides the `{OLD_RANK_NAME}` placeholder to **the current `rank:`** while `{RANK_NAME}` gets the `next:` **rankup's** `display-name:`.  
 If either `{OLD_RANK_NAME}` or `{RANK_NAME}` cannot find a `display-name:` the values from their non-`_NAME` variants will appear instead.  
 
-Your last rankup, however, will need a display-name [saved in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96). 
+Your last rankup, however, will need a display-name [saved in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96) since it will never have a `next:` rankup to get a `display-name:` from.  
 Unlike Ranks, Prestiges do not currently support display-names or the GUI list features.  
 `{OLD_RANK}` and `{RANK}` are supported in Prestiges.   
 ```yaml
