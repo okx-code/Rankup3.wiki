@@ -57,9 +57,25 @@ CommandsExample: # "heading:"
 ```  
 You may define as many commands as you like in the list. They support **all** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) as well.
 ### 2. `display-name:`
-You may have named your ranks exactly how you wanted them, but been unable to apply formatting or color codes directly to your `rank:` or `next:`. The rank `display-name:` feature is where you can do so and is recommended for providing a unique appearance to ranks, separate from your group/permission manager. This feature does not require a toggle in the configuration to be activated. Instead, you may simply add `display-name:` to your ranks in the rankups.yml. The `display-name:` provides the `{RANK_NAME}` and `{OLD_RANK_NAME}`. This is not to be confused with `{RANK}` and `{OLD_RANK}`. Specifically, the `display-name:` will provide the `{OLD_RANK_NAME}` placeholder to the `rank:` **being rankup'd from** and `{RANK_NAME}` will use the `display-name:` of the `next:` rank **being rankup'd to's** `display-name:`. In either case, if no `display-name:` is provided its respective `{OLD_RANK_NAME}` and `{RANK_NAME}` will default back to `{OLD_RANK}` and `{RANK}`. Your last rankup, however, will need a display-name [saved in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96). 
-Unlike Ranks, Prestiges do not currently support display-names or the GUI list features, though `{OLD_RANK}` and `{RANK}` are.
-Any ranks that do not have a displayname provided for the {RANK_NAME} placeholder will default back to their {RANK}.  
+You may have named your ranks exactly how you wanted them, but been unable to apply formatting or color codes directly to your `rank:` or `next:`.  
+The rankup `display-name:` feature is where you can do so and is recommended for providing a unique appearance to ranks, separate from your group/permission manager. This feature does not require a toggle in the configuration to be activated. Instead, you may simply add `display-name:` to your rankups in the rankups.yml. 
+ 
+`display-name:` provides the `{RANK_NAME}` and `{OLD_RANK_NAME}`. This is similar to `rank:` but the placeholders `{RANK}` and `{OLD_RANK}` are distinct from the prior.  
+
+`display-name:` more specifically provides the `{OLD_RANK_NAME}` placeholder to **the current `rank:`** while `{RANK_NAME}` gets the `next:` **rankup's** `display-name:`.  
+If either `{OLD_RANK_NAME}` or `{RANK_NAME}` cannot find a `display-name:` the values from their non-`_NAME` variants will appear instead.  
+
+Your last rankup, however, will need a display-name [saved in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96). 
+Unlike Ranks, Prestiges do not currently support display-names or the GUI list features.  
+`{OLD_RANK}` and `{RANK}` are supported in Prestiges.   
+```yaml
+DisplayNameExample:
+  rank: 'A'
+  next: 'B'
+  display-name: '&2A&r is &4Boring'
+  requirements: []
+```
+
 ### 3. `rankup:`  
 `rankup:` This section follows the same structure of the section by the same name in the locale and allows you to create custom messages for each rankup separate from the locale. All message fields accept [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)! `rankup:` is not available in prestiges [(see below)](#message-me).  
 ```yaml
