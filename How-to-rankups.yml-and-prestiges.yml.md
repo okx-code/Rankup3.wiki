@@ -96,7 +96,7 @@ The `from:` and `to:` sections are only used in prestiges.
 `from:` defines the group on the Rankup ladder a player needs to prestige at.  
 `to:` defines the group on the Rankup ladder a player is moved to on completion.  
 The permission groups specified in `to:` and `from:` should all use the name of the groups provided to Vault by your permission manager. For example, in LuckPerms the `<name>` of the group's `displayname.<name>` should be used in place of its internal name unless the display name/node isn't present.  
-Do **NOT** `to: 'displayname.<name>'`. Use only the `'<name>'` exactly (case-sensitive) instead of the group's name (like the luckperms `default` group). This means they should be text (alpha-numeric with no special symbols nor unicode).
+Do **NOT** `to: 'displayname.<name>'`. Use `to: '<name>'` exactly (case-sensitive) instead of the group's name (like the luckperms `default` group). This means they should be text (alpha-numeric with no special symbols nor unicode).
 ```yaml
 first: # heading:
   from: 'B' # the required and removed on completion permission group
