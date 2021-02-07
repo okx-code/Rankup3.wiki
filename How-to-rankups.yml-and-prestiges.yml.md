@@ -15,13 +15,12 @@ Examples throughout the wiki will change the name of this heading.
 The permission groups specified in `rank:` and `next:` should all use the name of the groups provided to Vault by your permission manager. For example, in LuckPerms the `'<name>'` of the group's `displayname.<name>` should be used in place of its internal name unless the display name/node isn't present.  
 Do **NOT** `rank: 'displayname.<name>'`. Use only the `'<name>'` exactly (case-sensitive) instead of the group's name (like the luckperms `default` group). This means they should be text (alpha-numeric with no special symbols nor unicode). 
 
-If you are using [`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) you should still avoid special symbols and/or unicode in these fields, as they may interfere with other plugins using vault.
+If you are using [`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47) you should still avoid special symbols and/or unicode in these fields, as they may interfere with other plugins using vault.
 ### 4. `requirements:`
 The `requirements:` section defines a list of required parameters the player needs to satify in order to move up the ladder (Rankup or Prestige) from *rank* to *next*.  
 The list of requirements can be disabled with `requirements: []`.  
 A requirement in the list can be any one or more from [The List of Requirements](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements).  
 #### An example of the minimum required fields with a default config.yml and non-empty requirements:
-
 ```yaml
 # text following a "# " is a comment in yaml
 heading: # "heading" is unused and could be named differently
@@ -41,7 +40,7 @@ For example: `money` deducts the subsequent amount while `moneyh` only checks th
 # Optionals
 ## You may also add the following sections to enable further features:
 ### 1. `commands:`
-`commands:` follows the format of `requirements:`. Each command listed is executed in-order after successfully meeting the requirements, executing `/rankup`, and [confirming the rankup](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L47). Commands do not require a preceding `/` to execute. `commands:` is also available in Prestiges.  
+`commands:` follows the format of `requirements:`. Each command listed is executed in-order after successfully meeting the requirements, executing `/rankup`, and [confirming the rankup](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L51). Commands do not require a preceding `/` to execute. `commands:` is also available in Prestiges.  
 ```yaml
 CommandsExample: # "heading:"
   rank: 'A'
@@ -55,7 +54,7 @@ CommandsExample: # "heading:"
     - 'title {PLAYER} subtitle {"text":"Congratulations!","bold":true,"color":"aqua"}' # adds a subtitle to the player's screen
     - 'title {PLAYER} title {"text":"Rankup'd!","bold":true,"color":"light_purple"}' # adds a title to the player's screen
 ```  
-You may define as many commands as you like in the list. They support **all** [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) as well.
+You may define as many commands as you like in the list. They support ***all [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)*** as well.
 ### 2. `display-name:`
 You may have named your ranks exactly how you wanted them, but been unable to apply formatting or color codes directly to your `rank:` or `next:`.  
 The rankup `display-name:` feature is where you can do so and is recommended for providing a unique appearance to ranks, separate from your group/permission manager. This feature does not require a toggle in the configuration to be activated. Instead, you may simply add `display-name:` to your rankups in the rankups.yml. 
@@ -65,7 +64,7 @@ The rankup `display-name:` feature is where you can do so and is recommended for
 `display-name:` more specifically provides the `{OLD_RANK_NAME}` placeholder to **the current `rank:`** while `{RANK_NAME}` gets the `next:` **rankup's** `display-name:`.  
 If either `{OLD_RANK_NAME}` or `{RANK_NAME}` cannot find a `display-name:` the values from their non-`_NAME` variants will appear instead.  
 
-Your last rankup, however, will need a display-name [saved in the configuration file](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L96) since it will never have a `next:` rankup to get a `display-name:` from.  
+Your last rankup, however, will need a display-name [saved in the configuration file](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L96) since it will never have a `next:` rankup to get a `display-name:` from.  
 Unlike Ranks, Prestiges do not currently support display-names or the GUI list features.  
 `{OLD_RANK}` and `{RANK}` are supported in Prestiges.   
 ```yaml
@@ -90,9 +89,9 @@ member:
 
 # How to `Prestiges`
 ## Each `heading:` in prestiges.yml defines a Prestige from the current `rank:` group to the `next:` group, transitionary `from:` group `to:` group sections, and some `requirements:`.  
-### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) are similar to Rankups but require 1 to 2 more headings than [the minimal Rankup example](#an-example-of-the-minimum-required-fields-with-a-default-configyml-and-non-empty-requirements).  
+### Prestiges [when enabled in config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L27-L35) are similar to Rankups but require 1 to 2 more headings than [the minimal Rankup example](#an-example-of-the-minimum-required-fields-with-a-default-configyml-and-non-empty-requirements).  
 ## On `from:` and `to:`  
-If you have group-based rankup disabled ([`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43)), these options are not mandatory and will do nothing if used.  
+If you have group-based rankup disabled ([`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47)), these options are not mandatory and will do nothing if used.  
 The `from:` and `to:` sections are only used in prestiges.  
 `from:` defines the group on the Rankup ladder a player needs to prestige at.  
 `to:` defines the group on the Rankup ladder a player is moved to on completion.  
@@ -106,7 +105,7 @@ first: # heading:
   requirements: # same as in Rankups
     - 'money 10000'
 ```
-In this example, when a player completes B rank, they will be able to /prestige to P1. If you are using group-based rankups ([`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43)), they will be removed from group B (the `from:` group), and added to the group A (the `to:` group) and the P1 group (the `next:` group).
+In this example, when a player completes B rank, they will be able to /prestige to P1. If you are using group-based rankups ([`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47), they will be removed from group B (the `from:` group), and added to the group A (the `to:` group) and the P1 group (the `next:` group).
 ## Message Me!
 Similar to customizing locale messages with `rankup:`, prestiges use the `prestige:` to customize messages per-prestige by following the same structure of the section by the same name in the locale. All message fields accept [config placeholders](https://github.com/okx-code/Rankup3/wiki/Config-Placeholders) and all [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) placeholders! `prestige:` is not available in rankups [(see above)](#3-rankup).
 
@@ -140,4 +139,4 @@ When a player successfully ranks up from A to B, one of three things will happen
 2. They will be charged $200 when they have prestiged to p1  
 3. They will be charged $300 when they have prestiged to p2
 
-This is the most significant difference between [`prestiges: false`](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21) and [`prestiges: true`](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21)
+This is the most significant difference between [`prestiges: false` and `prestiges: true`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47)
