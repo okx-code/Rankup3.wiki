@@ -29,17 +29,17 @@ The first time you start your server **with Rankup installed** the default **[ra
 As mentioned before, we will be using the permissions plugin **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** to manage our groups. We will be assuming you have already made groups for your ranks.
 
 ### An Example
-* beginner:
-* rank: beginner
+* default:
+* rank: default
 * next: member
 * requirements: - 'xp-level 5'
 
-#### **NOTE:** [though the `'beginner'` heading is unused](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#1-heading), `'rank'`, `'next'`, `'requirement'` and subsequent section names are **Case Sensitive!**
+#### **NOTE:** [though the `'default'` heading is unused](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#1-heading), `'rank'`, `'next'`, `'requirement'` and subsequent section names are **Case Sensitive!**
 
 We will use this example and build on it throughout this tutorial.
 ```yaml
-beginner:
-  rank: 'beginner'
+default:
+  rank: 'default'
   next: 'member'
   requirements:
     - 'xp-level 5' # the indentation of 2 spaces is very important
