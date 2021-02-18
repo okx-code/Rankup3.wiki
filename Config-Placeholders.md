@@ -9,8 +9,8 @@ Where config placeholders can be used, all PlaceholderAPI placeholders can be us
 | `{TO}` | [`to`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#on-from-and-to) | The player's next prestige level.
 | `{OLD_RANK_NAME}` | [`display-name`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name) | The `display-name` for the current rank.
 | `{RANK_NAME}` | [`display-name`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-display-name) | The `display-name` for the next rank.
-| `{MONEY}` | [`- money <amount>`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list) | The money requirement of the rankup or prestige.
-| `{MONEY_NEEDED}` | [`- money <amount>`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list) - current Vault balance, until 0 | The amount more money a player needs to rankup or prestige.
+| `{MONEY}` | [`- money <amount>`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list)<br>OR<br>[`- moneyh <amount>`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list)<br>by first in order | The money requirement of the rankup or prestige.
+| `{MONEY_NEEDED}` | ([`- money <amount>`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list)<br>OR<br>[`- moneyh <amount>`](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#list)<br>by first in order)<br>- Vault Balance<br>until <= 0 | The amount more money a player needs to rankup or prestige.
 | `{AMOUNT <requirement>}` | [N/A](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#how-to-specify-sub-requirements-in-placeholders) | The total amount of a requirement a player needs to rankup or prestige.
 | `{AMOUNT_DONE <requirement>}` | [N/A](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#how-to-specify-sub-requirements-in-placeholders) | The amount of a requirement a player has fulfilled.
 | `{AMOUNT_NEEDED <requirement>}` | [N/A](https://github.com/okx-code/Rankup3/wiki/List-of-Requirements#how-to-specify-sub-requirements-in-placeholders) | The amount of the requirement a player has left.
