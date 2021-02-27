@@ -10,9 +10,9 @@
 - [The basics](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#the-basics)
   - [Steps and Ladders](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#steps-and-ladders)
 - [Starting to Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)
-  - [Your First Rank](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)
-- [An Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#an-example)
-  - [Deciding on Options](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#deciding-on-options)
+- [Your First Rank](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)
+  - [An Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#an-example)
+- [Wrong Message](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#wrong-message)
   - [Confirmation GUI](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#confirmation-gui)
 
 ### [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
