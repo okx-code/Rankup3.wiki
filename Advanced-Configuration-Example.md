@@ -229,7 +229,7 @@ Commandless-escapeFrom-Rankless: # in prestiges.yml
     - 'playtime-minutes 2'
 ```
 ##### Commandless Escape From Rankless In Action
-If you have rules or a terms of service or any other kind of introductory requirements for players joining your server, this option is especially useful in combination with an alias for `/prestige`, like `/iagree`, `/yestorules`, etc. By requiring a user to take the 0th prestige in order to get a permission group, you can setup a system to require new players to `/agree` to the server's rules and click an item in the confirmation `gui:` before, for example building, leaving a spawn region defined in worldguard, or generally progressing through any another plugin that has permissions. 
+If you have rules or a terms of service or any other kind of introductory requirements for players joining your server, this option is especially useful in combination with an alias for `/prestige`, like `/iagree`, `/yestorules`, etc. By requiring a user to take the 0th prestige in order to get a permission group, you can setup a system to require new players to `/agree` to the server's rules and click an item in the confirmation `gui:` before, for example building, leaving a spawn region defined in worldguard, or generally progressing through any other plugin with permissions. 
 *** 
 # End-User Version Notes
 #### Customizing your ranks and their appearance in-game has gotten refined and improved within Rankup3's ``/ranks`` interface options: Either Text Or GUI.
