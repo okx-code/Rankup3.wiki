@@ -232,6 +232,7 @@ Commandless-escapeFrom-Rankless: # in prestiges.yml
 `rank0` and `prestige0` are placeholders for the groups you want players to have in your permission plugin.
 ##### Commandless Escape From Rankless In Action
 If you have rules or a terms of service or any other kind of introductory requirements for players joining your server, this option is especially useful in combination with an alias for `/prestige`, like `/iagree`, `/yestorules`, etc. By requiring a user to take the 0th prestige in order to get a permission group, you can setup a system to require new players to `/agree` to the server's rules and click an item in the confirmation `gui:` before, for example building, leaving a spawn region defined in worldguard, or generally progressing through any other plugin with permissions.  
+Ending this wall of text with a callback to the section's name: players will `/prestige` onto the Rankup **and** Prestige ladders *simultaneously* with this setup, which is literally the escape from Rankless.  
 In the example, I used `- 'playtime-minutes 2'` to prevent bots by requiring an amount of time before running the command on the server.  
 It also _makes_ time for players to actually read the rules.
 *** 
