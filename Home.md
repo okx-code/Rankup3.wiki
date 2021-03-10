@@ -26,5 +26,8 @@ A reference page containing all a list of built-in placeholders for use in your 
 # [PAPI Placeholders](https://github.com/okx-code/Rankup3/wiki/PAPI-Placeholders)
 [Rankup3](https://www.spigotmc.org/resources/rankup.76964/) has [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support! This page contains the list of included placeholders. 
 
+# [FAQ](https://github.com/okx-code/Rankup3/wiki/FAQ)
+The page with responses to the most relevant inquiries.
+
 # [For Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
 Interested in contributing or making your own set of requirements? Then this is the page you want to check out!
