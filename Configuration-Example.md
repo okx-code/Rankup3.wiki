@@ -3,10 +3,10 @@
 * Vault-Compatible Group Management Plugin
 * Pre-defined Permission Groups in prior Plugin for each rank/prestige when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47) (default).
 # Steps and Ladders
-## `/ranks` by default shows the entire Rankup "Ladder" or discrete set of Rankups available.
-## `/prestiges` instead shows the entire Prestige "Ladder" [when enabled](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L21).
 ### Each Rankup or Prestige is a step on their respective ladder.
 ### Each Prestige can also slide players down or up the Rankup ladder.
+## `/ranks` displays the entire Rankup "Ladder" or discrete set of available Rankup steps.
+## `/prestiges` displays the entire Prestige "Ladder" [when enabled](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L21).
 ## Starting to Format
 * [Each rankup needs a `heading:`, `rank:`, `next:`, and `requirements:` to be valid.](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#these-are-the-4-required-sections-in-the-rankupsyml-file-necessary-for-a-rankup-to-be-considered-valid-individually)
 * You can only have one starter rank as multiple _"roots"_ aren't possible. Multiple roots will cause the following error:
@@ -18,21 +18,20 @@
 # Your First Rank
 The first time you start your server **with Rankup installed** the default **[rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)**, **[config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml)**, and **[locale](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale)** will generate like **[this](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)**. Stop your server once the plugins have loaded. The **[rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)** file is where you will add your ranks to. We recommend you take your time to read through it and all the comments. You can safely remove the comments and refer to them in the above link if you prefer. Make sure to preserve the syntax outside the comments if you do delete large portions of comments. 
 
-**IMPORTANT:** If you change the configuration file while the server is running, some settings may not be applied untill the next restart. However, you can safely work on the rankups.yml, prestiges.yml, and locale files while the server is running and use the command `/rankup3 reload` or `/pru reload` to apply any saved changes from those files. Contrary to what you might believe, **reloading Rankup specifically with the command will not cause issues**. If it does, then you've made a mistake somewhere in your YAML code. Check your console, check out the **[FAQ](https://github.com/okx-code/Rankup3/wiki/FAQ)** or ask for support in the **[Rankup Section](https://discord.gg/zbkbhBj)** of Okx's Discord Server if you're a premium user.  
+**IMPORTANT:** If you change the configuration file while the server is running, some settings may not be applied until the next restart. However, you can safely work on the rankups.yml, prestiges.yml, and locale files while the server is running and use the command `/rankup3 reload` or `/pru reload` to apply saved changes from those files. **Reloading Rankup with the command will not cause issues**. Errors may occur while reloading when the files contain [invalid user-generated YAML code](https://github.com/okx-code/Rankup3/wiki/FAQ#YAML-Questions).  
 
 **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is strongly recommended and will be used throughout the below examples to manage our groups.
 
 ### First Example
-We will use this example and build on it throughout this tutorial.
+This example will provide the basis for the entire tutorial.
 ```yaml
 defaultToMember:
   rank: 'default'
   next: 'member'
   requirements:
     - 'xp-level 5' # the indentation of 2 spaces is very important
-    # because YAML files are whitespace/formatting sensitive.
+    # YAML files are whitespace and format sensitive.
 ```
-
 #### First Example Line By Line Breakdown:
 1. [`defaultToMember:`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#1-heading) Indicates the subsequent indendented subsections are part of a rankup step on the ladder. The text `defaultToMember` must only be unique from all other `heading:` sections.
 2. [`rank: 'default'`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#2-rank) Sets the group players must be in to be able to use this rankup step from "default". (`default` is our example current group in {OLD_RANK})
@@ -42,12 +41,12 @@ defaultToMember:
 
 Follow the links provided in 1 through 5 to see more detailed descriptions of these sections.  
 
-Using that example as our first rank in rankups.yml, now we're ready to `/pru reload` or `/rankup3 reload` to apply the changes while the server is running.
+After replacing the default example in rankups.yml with the [first example](#First-Example), now we're ready to `/pru reload` or `/rankup3 reload` to apply the changes while the server is running.
 ###### The plugin used to be called PrisonRankup, which is why [pru is still an alias](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/plugin.yml#L13-L16).
 ## Group Management
 Assuming all users start with the 'default' group, anyone should be able to immediately see the rankup as `Current` or in-progress!  
-Before trying to complete the rankup, let's create the group `member`, otherwise Rankup won't change the player's group from default.  
-To create our group we'll be using the **[LuckPerms](https://luckperms.net/wiki/General-Commands#lp-creategroup-name-weight-displayname)** command.
+Before trying to complete the rankup, let's create the group `member`, otherwise Rankup won't change the player's groups.  
+To create our group we'll be using the **[LuckPerms creategroup](https://luckperms.net/wiki/General-Commands#lp-creategroup-name-weight-displayname)** command.
 ```
 /lp creategroup member
 ```
@@ -67,19 +66,19 @@ You might think something went wrong, but that's not the case! This is the defau
 rankup:
     requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
 ```
-Add the section above to the rank you're making. Be sure to properly _indent it_ (2 spaces). As you can see, this is exactly the same message we wrote in Option 1. This method enables per rank message customization using an identical format to the structure provided in the `locale`. You can customize the messages from the locale by copying those lines into your rankups in rankups.yml, making sure to use the identical structure found in your locale or [the default locale file](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale). Continuing our example, after you've pasted the provided message into `rankups.yml` your rankup step should look like this:  
+Add the section above to the rankup step in rankups.yml and be sure to properly _indent it_ (2 spaces). This option enables per rank message customization using an identical format to the structure provided in the `locale`. You can customize the messages from the locale by copying those lines into your rankups in rankups.yml, making sure to use the identical structure found in your locale or [the default locale file](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale) and **properly _indenting_**. Continuing our example, after you've pasted the provided message into `rankups.yml` your rankup step should look like this:  
 ```yaml
 beginner:
   rank: beginner
   next: member
   requirements:
-  - xp-level 5
+    - xp-level 5
   rankup:
     requirements-not-met: "&cYou have {AMOUNT_DONE xp-level}, and need {AMOUNT xp-level} xp levels to rankup!"
 ```  
 Let's analyze the last 2 lines:  
-1. [`rankup:`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#3-rankup) tells Rankup which section of the locale's messages we are overwriting for this particular rankup. The path for custom messages for rankups **must** be the same as in our locale file. For example, changing the prestiges' messages instead requires [`prestige:`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#message-me).  
-2. `requirements-not-met: <text>` is the message we're overwriting from the `locale`. You need to properly _indent_ it as well (2 spaces).  
+1. [`rankup:`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#3-rankup) tells Rankup which section of the locale's messages we are overwriting for this step. The path used to overwrite custom messages in rankups **must** follow the same subsection construction as in our locale file. For example, changing the prestiges' messages requires [`prestige:`](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#message-me) instead of `rankup:`.  
+2. `requirements-not-met: <text>` is the message we're overwriting from the `locale`. Properly _indent_ overwritten messages as well.
 ### Option 2:  
 [Open the `locale` folder and open your language of choice](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale), in our case [`en.yml`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/locale/en.yml).  
 At the very top of the file, you can see the message we just received in chat: `requirements-not-met: "You need {MONEY} money to rankup."`. Changing the `{MONEY}` part to `{AMOUNT <requirement>}`, or in our case `xp-level`, will "fix" the problem.  
@@ -105,7 +104,8 @@ That looks much better! Now let's try again with 5 xp levels.
 /xp set @p 5 levels
 /rankup
 ```
-You should either succeed, be required to type to confirm, or move to the next section about the Confirmation GUI.
+You should either successfully rankup, be required to type to confirm then rankup, or move to the next section about the Confirmation GUI.  
+If you don't [enable the Confirmation GUI](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L49-L51) the below section is not applicable.
 ## Confirmation GUI
 Hmm, we hover over the emerald block and it says "Confirm. Rankup to member", but it doesn't say anything about needing the xp levels. Let's do something about that!
 Just like with `requirements-not-met: <text>`, we can use [Option 1](#Option-1)or [Option 2](#Option-2) to remedy the confirmation `gui:`. For this example we'll start with [Option 2](#Option-2).  
