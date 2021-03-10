@@ -7,13 +7,17 @@
   - [What's Special About Prestiges?](https://github.com/okx-code/Rankup3/wiki/How-to-rankups.yml-and-prestiges.yml#whats-special-about-prestiges)
 
 ### [Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
-- [The basics](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#the-basics)
+- [Minimum Requirements](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#minimum-requirements-to-use-rankup)
   - [Steps and Ladders](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#steps-and-ladders)
-- [Starting to Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)
 - [Your First Rank](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank)
+  - [Starting to Format](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#starting-to-format)
   - [An Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#an-example)
+  - [Group Management](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#group-management)
 - [Wrong Message](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#wrong-message)
-  - [Confirmation GUI](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#confirmation-gui)
+  - [Option 1](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#option-1)
+  - [Option 2](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#option-2)
+  - [Post Options](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#post-options)
+- [Confirmation GUI](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#confirmation-gui)
 
 ### [Advanced Configuration Example](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example)
 -  [How to implement CUSTOM requirements](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#how-to-implement-custom-requirements)
@@ -35,5 +39,6 @@
 - [Config PAPI Placeholders](https://github.com/okx-code/Rankup3/wiki/PAPI-Placeholders#config-papi-placeholders)
 
 ### [FAQ](https://github.com/okx-code/Rankup3/wiki/FAQ)
+  - [YAML Questions](https://github.com/okx-code/Rankup3/wiki/FAQ#yaml-questions)
 
 ### [For Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
