@@ -1,5 +1,5 @@
 ### Where should I start using this plugin?
-> [Try the step by step configuration examples!](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
+> Review the [YAML Questions](#YAML-Questions) and then [follow the step by step configuration example!](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
 ### Where can I find the latest default files for updating?
 > [You can see the default config here.](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)
 ### Where are a players' rankups stored in Rankup?
@@ -32,7 +32,16 @@
 Update your version of Rankup.
 ### Can I have a GUI for /ranks or /prestiges?
 > Yes, with Rankup 3.10 or newer.
-
+# YAML Questions
+### How should I make changes to the plugin files?
+> Use a source code editor like Notepad++, Sublime Text, IntelliJ IDEA, Visual Studio, Emacs, Vim, etc. when editing the files to "syntax highlight" or color the functional code. You should edit the plugin's files in a code editor with YAML syntax highlighting whenever possible.
+### What sections of the provided rankups.yml or prestiges.yml should be replaced/removed?
+> You should remove or replace from the examples any functional code.  
+> Code following a "#" is known as a `comment`. _Comments_ are non-functional code which the plugin will ignore and are used to embed notes in the files.  
+> Deleting comments is completely optional and will not impact the plugin.
+### I got an error at startup or when reloading the plugin, what should I do?
+> Validate your code's syntax before, during, and after making changes. **[CodeBeautify](https://codebeautify.org/yaml-validator)** provides a syntax validation service.  
+> If validation online is unavailable or you are unwilling to rely on another service, then the plugin will often describe file parsing errors in the console by providing line and column numbers to the problem. You can always read the console after running commands that fail or utilize the Rankup **[Discord Server](https://discord.gg/zbkbhBj)** if you have purchased the plugin.
 ### How do I write multi-line messages?
 
 > https://yaml-multiline.info/
@@ -61,4 +70,4 @@ firstline
 secondline
 ```  
 Of these two, the first is recommended by Okx.  
-The other newline behaviour options detailed in https://yaml-multiline.info/ are not recommended for beginners and are not included in default configurations.
+The other newline behavior options detailed in https://yaml-multiline.info/ are not recommended for beginners and are not included in default configurations.
