@@ -36,9 +36,9 @@ Update your version of Rankup.
 ### How should I make changes to the plugin files?
 > Use a source code editor like Notepad++, Sublime Text, IntelliJ IDEA, Visual Studio, Emacs, Vim, etc. when editing the files to "syntax highlight" or color the functional code. You should edit the plugin's files in a code editor with YAML syntax highlighting whenever possible.
 ### What sections of the provided rankups.yml or prestiges.yml should be replaced/removed?
-> You should remove or replace from the examples any functional code.  
+> You should remove or replace any functional code from the examples.  
 > Code following a "#" is known as a `comment`. _Comments_ are non-functional code which the plugin will ignore and are used to embed notes in the files.  
-> Deleting comments is completely optional and will not impact the plugin.
+> You can safely remove the comments and refer to the **[rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml)** file in this repository if you prefer. Make sure to preserve the syntax of the functional code when deleting large sections of the files.
 ### I got an error at startup or when reloading the plugin, what should I do?
 > Validate your code's syntax before, during, and after making changes. **[CodeBeautify](https://codebeautify.org/yaml-validator)** provides a syntax validation service.  
 > If validation online is unavailable or you are unwilling to rely on another service, then the plugin will often describe file parsing errors in the console by providing line and column numbers to the problem. You can always read the console after running commands that fail or utilize the Rankup **[Discord Server](https://discord.gg/zbkbhBj)** if you have purchased the plugin.
