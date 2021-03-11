@@ -34,7 +34,7 @@ Update your version of Rankup.
 > Yes, with Rankup 3.10 or newer.
 # YAML Questions
 ### How should I make changes to the plugin files?
-> Use a source code editor like Notepad++, Sublime Text, IntelliJ IDEA, Visual Studio, Emacs, Vim, etc. when editing the files to "syntax highlight" or color the functional code. You should edit the plugin's files in a code editor with YAML syntax highlighting whenever possible.
+> Use a source code editor like Sublime Text, Notepad++, Visual Studio, IntelliJ IDEA, Emacs, Vim, etc. when editing the files to "syntax highlight" or color the functional code. You should edit the plugin's files in a code editor with YAML syntax highlighting whenever possible.
 ### What sections of the provided rankups.yml or prestiges.yml should be replaced/removed?
 > You should remove or replace any functional code from the examples.  
 > Code following a "#" is known as a `comment`. _Comments_ are non-functional code which the plugin will ignore and are used to embed notes in the files.  
