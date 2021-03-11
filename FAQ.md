@@ -12,15 +12,15 @@
 > You can read about why this message is displayed in [this section of the Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#your-first-rank).  
 > You can read about how to change the message's contents in [this section of the Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example#wrong-message).
 ### Do I need to add a command to manually change a player's group?
-> No, Rankup automatically changes a player's groups when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
+> No, Rankup automatically changes a player's groups when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47) (default).
 ### Does this clear a player's other groups or just change their rankup group?
-> Rankup only changes the groups specified by the given rankup step in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml) when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/config.yml#L37-L43) (default).
+> Rankup only changes the groups specified by the given rankup step in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml) when [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47) (default).
 ### When I /rankup and/or /prestige, I don't get any rank or prestige. What do I do?
 > This is a known issue if using GroupManager. GroupManager does not support Vault correctly, as it has not been updated since 1.7.  
 > If you are on any permission manager not supported by Vault, like GroupManager or PermissionsEx, there are steps to [migrate to LuckPerms, the permissions plugin used in this wiki's example configurations, here](https://luckperms.net/wiki/Migration).  
 ### When I /rankup and/or /prestige, my rank/prestige doesn't change. What do I do?
 > Make sure the group you want to rankup to actually exists in your Vault-Compatible group management plugin and has the same name.
-> Otherwise, verify your groups are named identically to the rankup step's [`rank:`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/rankups.yml#L12) and [`next:`](https://github.com/okx-code/Rankup3/blob/2bb17a0b714c36f0985a2973be849964766d8b98/src/main/resources/rankups.yml#L14) in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml). If the error occurs with `/prestige`, also check that prestiges have [been enabled in config.yml](https://github.com/okx-code/Rankup3/blob/64dafd2171029df556f279ec46cc062f6974b87e/src/main/resources/config.yml#L21).
+> Otherwise, verify your groups are named identically to the rankup step's [`rank:`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml#L12) and [`next:`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml#L14) in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml). If the error occurs with `/prestige`, also check that prestiges have [been enabled in config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L21).
 ### Why don't players automatically rankup when I have Auto-Rankup enabled?
 > Auto-rankup needs the permission rankup.auto. It's provided by default but you may have negated it.
 ### What Rankup version do I need for Minecraft version 1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
