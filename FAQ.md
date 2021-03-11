@@ -1,5 +1,9 @@
+### What Rankup version do I need for Minecraft version 1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
+> The latest Rankup version supports all Minecraft Spigot server versions. Rankup remained compatible with 1.15 and 1.16 on release and is expected to maintain compatibility with 1.17 when Spigot and other dependencies become available.
 ### Where should I start using this plugin?
 > Review the [YAML Questions](#YAML-Questions) and then [follow the step by step configuration example!](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
+### What Servers Can I Use With Rankup?
+> Do not use CraftBukkit with Rankup. Rankup is made by Okx specifically for [Spigot](https://www.spigotmc.org/). The popular Spigot fork [Paper](https://papermc.io/) is _usually_ compatible. [Tuinity](https://github.com/Spottedleaf/Tuinity) and other forks are not recommended due to the volatility of rolling release server patchers. That's not an insult to server patchers or their authors, it's simply a byproduct of that release model. Though Rankup _may_ operate on rolling release server patchers, they are too numerous to test individually for real-time compatibility. Only Spigot is guaranteed by Okx. Paper is _expected_ **not guaranteed**. If your files are 100% valid but the plugin encounters errors or has unusual behavior while running on a server other than Spigot or Paper, you should revert to Spigot and test your files. Always keep your server up-to-date, but especially so when running Paper or another rolling release server patcher.
 ### Where can I find the latest default files for updating?
 > [You can see the default config here.](https://github.com/okx-code/Rankup3/tree/master/src/main/resources)
 ### Where are a players' rankups stored in Rankup?
@@ -23,10 +27,6 @@
 > Otherwise, verify your groups are named identically to the rankup step's [`rank:`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml#L12) and [`next:`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml#L14) in your [rankups.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/rankups.yml). If the error occurs with `/prestige`, also check that prestiges have [been enabled in config.yml](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L21).
 ### Why don't players automatically rankup when I have Auto-Rankup enabled?
 > Auto-rankup needs the permission rankup.auto. It's provided by default but you may have negated it.
-### What Rankup version do I need for Minecraft version 1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
-> The latest Rankup version supports all Minecraft versions.
-### What Servers Can I Use With Rankup?
-> Do not use CraftBukkit with Rankup. Rankup is made by Okx specifically for [Spigot](https://www.spigotmc.org/). The popular Spigot fork [Paper](https://papermc.io/) is _usually_ compatible. [Tuinity](https://github.com/Spottedleaf/Tuinity) and other forks are not recommended due to the volatility of rolling release server patchers. That's not an insult to server patchers or their authors, it's simply a byproduct of that release model. Though Rankup _may_ operate on rolling release server patchers, they are too numerous to test individually for real-time compatibility. Only Spigot is guaranteed by Okx. Paper is _expected_ **not guaranteed**. If your files are 100% valid but the plugin encounters errors or has unusual behavior while running on a server other than Spigot or Paper, you should revert to Spigot and test your files. Always keep your server up-to-date, but especially so when running Paper or another rolling release server patcher.
 ### I'm getting a PlaceholderAPI error:
 > `Caused by: java.lang.ClassNotFoundException: me.clip.placeholderapi.PlaceholderAPI`
 Update your version of Rankup.
