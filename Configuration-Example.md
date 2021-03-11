@@ -68,8 +68,8 @@ rankup:
 Add the section above to the rankup step in rankups.yml and be sure to properly _indent it_ (2 spaces). This option enables per rank message customization using an identical format to the structure provided in the `locale`. You can customize the messages from the locale by copying those lines into your rankups in rankups.yml, making sure to use the identical structure found in your locale or [the default locale file](https://github.com/okx-code/Rankup3/tree/master/src/main/resources/locale) and **properly _indenting_**. Continuing our example, after you've pasted the provided message into `rankups.yml` your rankup step should look like this:  
 ```yaml
 beginner:
-  rank: beginner
-  next: member
+  rank: 'default'
+  next: 'member'
   requirements:
     - xp-level 5
   rankup:
@@ -137,8 +137,8 @@ To change the lore on the items in the UI to tell players how many xp levels the
 #### Modify your rankups.yml like so:  
 ```yaml
 beginner:
-  rank: beginner
-  next: member
+  rank: 'default'
+  next: 'member'
   requirements:
   - xp-level 5
   rankup:
