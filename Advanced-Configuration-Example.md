@@ -16,7 +16,7 @@ This is the page where you'll find answers to specific questions about configuri
 
 > Need more customization? If you can write Java, see [Developers](https://github.com/okx-code/Rankup3/wiki/Developers)
 
-**IMPORTANT:** Make sure the plugin you want to use supports **PlaceholderAPI** (PAPI), if it doesn't you won't be able to use it.
+#### **IMPORTANT:** Make sure the plugin you want to use supports **PlaceholderAPI** (PAPI), if it doesn't you won't be able to use it.
 
 First of all, you'll need a placeholder. It needs to output a **raw number**. That means that there can't be any periods/dots or comma's mixed in there.  
 For example, if the placeholder outputs it like this it won't work:
@@ -26,6 +26,7 @@ For example, if the placeholder outputs it like this it won't work:
 Only __whole, unformatted numbers__ will work.
 
 Now onto the syntax. This is the template:
+###### Template
 ```yaml
 RankName:
   rank: 'currentRank'
