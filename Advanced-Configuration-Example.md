@@ -121,6 +121,54 @@ RankName:
         material: BLACK_STAINED_GLASS_PANE
         name: ' '
 ```
+
+# Change Requirement Chat Color When Completed!
+
+![](https://i.imgur.com/zK1aybS.png)
+
+The config that you see above. all in the `rankups.yml`!
+```yaml
+    requirements-not-met: |-
+      &4&m+                                       +
+      &cYou need
+      &c- &d&l$%rankup_money_formatted% &c&l- &b[%progress_bar_{PERCENT_DONE money}_c:&d|_p:&d|_r:&3|_l:20_m:100_fullbar:&a&lCompleted!%&b]
+      &c- &d&l$%rankup_money_formatted% &c&l- %progress_bar_{AMOUNT_DONE money}_p:&b{AMOUNT_DONE money}_l:1_m:{AMOUNT money}_fullbar:&d{AMOUNT money}%&d/&d{AMOUNT money}
+      &c- &d&l%rankup_requirement_xp-level% &5&lXP levels &c&l- &b[%progress_bar_{PERCENT_DONE xp-level}_c:&d|_p:&d|_r:&3|_l:20_m:100_fullbar:&a&lCompleted!%&b]
+      &cto rankup from &7&l%rankup_current_rank%&r&c to &e&l%rankup_next_rank%&r&c!
+      &4&m+                                       +
+```
+
+#### The important bit:
+**Note: This placeholder uses the `money` requirement.** Here are the instructions to **[change it](https://github.com/okx-code/Rankup3/wiki/Advanced-Configuration-Example#change-the-requirement-itself)**.
+```yaml
+%progress_bar_{AMOUNT_DONE money}_p:&b{AMOUNT_DONE money}_l:1_m:{AMOUNT money}_fullbar:&d{AMOUNT money}%&d/&d{AMOUNT money}
+```
+
+## Installation Process.
+#### 1. Install PlaceholderAPI (PAPI).
+###### - **[PlaceholderAPI Spigot page](https://www.spigotmc.org/resources/placeholderapi.6245/)**.
+#### 2. Install Progress extension.
+###### - Execute `/papi ecloud download progress`.
+#### 3. Reload PlaceholderAPI.
+###### - Execute `/papi reload`.
+
+### What you need to change when you want to...
+**important:  Look for the `>>> <<<`. If you copy paste the following placeholders, be sure to remove the `>>> <<<`.**
+#### Change the amount of the requirement.
+> Change the requirement itself. The placeholders will adapt to the changes without you needing to change the actual placeholder.
+#### Change the requirement itself.
+> `%progress_bar_{AMOUNT_DONE >>>money<<<}_p:&b{AMOUNT_DONE >>>money<<<}_l:1_m:{AMOUNT >>>money<<<}_fullbar:&d{AMOUNT >>>money<<<}%&d/&d{AMOUNT >>>money<<<}`
+#### Change the colors of the text.
+> change the following in the placeholder itself
+##### 1. Change the color the text turns to when the amount required is reached.
+> `%progress_bar_{AMOUNT_DONE money}_p:&b{AMOUNT_DONE money}l:1_m:{AMOUNT money}_fullbar:>>>&d<<<{AMOUNT money}%&d/&d{AMOUNT money}`
+##### 2. Change the color the text is when the amount required hasn't been reached yet.
+> `%progress_bar_{AMOUNT_DONE money}_p:>>>&b<<<{AMOUNT_DONE money}_l:1_m:{AMOUNT money}_fullbar:&d{AMOUNT money}%&d/&d{AMOUNT money}`
+##### 3. Change the color of the `total` in `X/total`.
+> `%progress_bar_{AMOUNT_DONE money}_p:&b{AMOUNT_DONE money}_l:1_m:{AMOUNT money}_fullbar:&d{AMOUNT money}%&d/>>>&d<<<{AMOUNT money}`
+##### 4. Change the color of the `/` in `X/total`.
+> `%progress_bar_{AMOUNT_DONE money}_p:&b{AMOUNT_DONE money}_l:1_m:{AMOUNT money}_fullbar:&d{AMOUNT money}%>>>&d<<</&d{AMOUNT money}`
+
 ### Customize your Ranksgui!
 - Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. materials must match the **[Spigot ENUM](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)**
 ***
