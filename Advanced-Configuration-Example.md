@@ -122,6 +122,10 @@ RankName:
         name: ' '
 ```
 
+
+### Customize your Ranksgui!
+- Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. materials must match the **[Spigot ENUM](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)**
+
 # Change Requirement Chat Color When Completed!
 
 ![](https://i.imgur.com/zK1aybS.png)
@@ -169,8 +173,6 @@ The config that you see above. all in the `rankups.yml`!
 ##### 4. Change the color of the `/` in `X/total`.
 > `%progress_bar_{AMOUNT_DONE money}_p:&b{AMOUNT_DONE money}_l:1_m:{AMOUNT money}_fullbar:&d{AMOUNT money}%>>>&d<<</&d{AMOUNT money}`
 
-### Customize your Ranksgui!
-- Make `material` for `incomplete`, `current` and `complete` the same material but different for each rank so when you open the GUI each rank has its own item. materials must match the **[Spigot ENUM](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)**
 ***
 # Gui Offset Explanation  
 ![](https://i.imgur.com/rlLlcrp.png)  
