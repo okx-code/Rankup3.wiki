@@ -21,7 +21,7 @@ Below is a list of types and how you can use them.
     rank: String - the group name of the rank
     name: String - the display name of the rank
     requirements: Requirement[] - a list of all the rank's requirements
-    requirement('name'): RequirementContext - get the specified requirement by its name
+    requirement('name'): Requirement - get the specified requirement by its name
     done: Boolean - true if the player has completed all requirements
     index: Int - Position in list of ranks
 
