@@ -25,7 +25,7 @@ Below is a list of types and how you can use them.
     done: Boolean - true if the player has completed all requirements
     index: Int - Position in list of ranks
 
-### Prestige
+#### Prestige
 Contains all fields from ranks
 
      from: String
