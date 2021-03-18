@@ -9,6 +9,8 @@ Most of the following values are available as the context, if it makes sense for
     ranks: Rank[] - a list of all ranks
     rank: Rank or Prestige
     next: Rank or Prestige
+    seconds: Int
+    seconds_left: Int
 
 ## Types Reference
 
