@@ -38,4 +38,4 @@ Contains all fields from ranks
     total: Double
     progress: Double
     remaining: Double - equal to total minus progress
-  ###   percent: Double - goes from 0 to 1, for actual percent do {{ (requirement.percent * 100) }}
+    percent: Double - goes from 0 to 1, for actual percent do {{ (requirement.percent * 100) }}
