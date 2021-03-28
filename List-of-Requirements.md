@@ -2,7 +2,8 @@
 
 Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>`. In placeholders, sub-requirements are `<requirement>#<sub-requirement>`.
 
-For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#stone}/{AMOUNT block-break#stone}. {AMOUNT_NEEDED block-break#stone} stone left to break.'`, or in PlaceholderAPI, `%rankup_requirement_block-break#stone%`
+For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-break#STONE}/{AMOUNT block-break#stone}. {AMOUNT_NEEDED block-break#STONE} stone left to break.'`, or in PlaceholderAPI, `%rankup_requirement_block-break#stone%`
+Use the spigot enum pages for [entities](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/package-summary.html) and [items](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/material/package-summary.html) when declared in requirements.
 
 ## List
 
@@ -18,15 +19,15 @@ For example, you might have `requirements-not-met: 'You have {AMOUNT_DONE block-
 | `group` | text | no | no | Requires a player to be in at least one of a list of groups, separated by spaces. | `group vip mvp`
 | `permission` | text | no | no | Requires player to have at least one of a list of permissions, separated by spaces. | `permission permission.one permission.two`
 | `world` | text | no | no | Requires a player to be in any of the worlds listed, separated by spaces. | `world my_world_nether my_world_the_end`
-| `player-kills` | text | no | no | Players killed. Uses the Minecraft statistic. | `player-kills 15`
-| `mob-kills` | text | yes | no | Mobs of a certain type killed. Uses the Minecraft statistic. | `mob-kills skeleton 100`
-| `item` | number | yes | yes | The amount of items a player has | `item diamond 64`
-| `itemh` | number | yes | no | As above, but does not take items away | `itemh glass 64`
-| `use-item` | number | yes | no | The amount of times a player has used an item. | `use-item diamond_sword 200`
-| `block-break` | number | yes | no | The amount of times a player has broken a block | `block-break stone 1000`
-| `craft-item` | number | yes | no | The amount of times a player has crafted an item | `craft-item stone_bricks 256`
+| `player-kills` | number | no | no | Players killed. Uses the Minecraft statistic. | `player-kills 15`
 | `total-mob-kills` | number | no | no | The total amount of mob kills a player has | `total-mob-kills 500`
-| `advancement` | text | no | no | Checks for a specific Minecraft advancement | `advancement story/obtain_armor`
+| `mob-kills` | number | yes | no | [Mobs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/package-summary.html) of the specified type killed. Uses the Minecraft statistic. | `mob-kills Skeleton 100`
+| `item` | number | yes | yes | The amount of [items](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) a player currently has | `item DIAMOND 64`
+| `itemh` | number | yes | no | As prior, but does not deduct [items](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) from the player | `itemh GLASS 64`
+| `use-item` | number | yes | no | The amount of times a player has used an [item](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `use-item DIAMOND_SWORD 200`
+| `block-break` | number | yes | no | The amount of times a player has broken a [block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | `block-break STONE 1000`
+| `craft-item` | number | yes | no | The amount of times a player has crafted an [item](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | `craft-item STONE_BRICKS 256`
+| `advancement` | text | no | no | Checks for a specific Minecraft [advancement](https://minecraft.fandom.com/wiki/Advancement#List_of_advancements) | `advancement story/obtain_armor`
 
 # Soft-Dependent Requirements
 
