@@ -58,7 +58,7 @@ You might think something went wrong, but that's not the case! This is the defau
 # Wrong Message
 ### You have 2 options to change messages:
 1. Add a section to each rankup overriding the messages from the locale to display the correct text. This is the method recommended by the plugin's author Okx.  
-2. Edit the `locale` for your language of choice. We will be using `plugins/rankup/locale/en.yml`. Editing the locale significantly more planning as these messages may affect **all rankup steps** unless overridden by option 1.  
+2. Edit the `locale` for your language of choice. We will be using `plugins/rankup/locale/en.yml`. Editing the locale requires significantly more planning as these messages may affect **all rankup steps** unless overridden by option 1.  
 ###### These options also apply to prestiges in prestiges.yml
 ### Option 1:  
 ```yaml
