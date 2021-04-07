@@ -127,11 +127,11 @@ a: # heading:
   next: 'B'
   requirements:
     default: # used when a player hasn't prestiged
-      - money 100
+      - 'money 100'
     p1: # used in p1
-      - money 200
+      - 'money 200'
     p2: # used in p2
-      - money 300
+      - 'money 300'
 ```
 When a player successfully ranks up from A to B, one of three things will happen:  
 1. They will be charged $100 when they have not yet prestiged  
