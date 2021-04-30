@@ -2,7 +2,7 @@
 * Vault
 * Vault-Compatible Group Management Plugin
 * Pre-defined Permission Groups in prior Plugin for each rank/prestige.
-## Verify `config.yml` contains [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47)
+## Verify `config.yml` contains [`permission-rankup: false`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47) (default)
 ## This example does not cover [`permission-rankup: true`](https://github.com/okx-code/Rankup3/blob/master/src/main/resources/config.yml#L41-L47)
 # Steps and Ladders
 ### Each Rankup or Prestige is a step on their respective ladder.
