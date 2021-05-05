@@ -1,5 +1,9 @@
-### What Rankup version do I need for Minecraft version 1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
-> The latest Rankup version supports all Minecraft Spigot server versions. Only Minecraft Versions 1.13+ support all Rankup features. Rankup remained compatible with 1.15 and 1.16 on release and is expected to maintain compatibility with 1.17 when Spigot and other dependencies become available. Always keep plugins like Rankup up-to-date.
+### What Rankup version do I need for Minecraft version 1.17/1.16/1.15/1.14/1.13/1.12/1.11/1.10/1.9/1.8/1.7?
+> The latest Rankup version supports all Minecraft Spigot server versions. Only Minecraft Versions 1.13+ support all Rankup features.  
+> An example of features that don't function in versions 1.12 or older includes any `requirements:` that check the Vanilla statistics menu since these are not available in 1.12 or lower due to [major changes](https://minecraft.fandom.com/wiki/Java_Edition_1.13/Flattening#Block_and_item_IDs).  
+> Rankup remained compatible with 1.15 and 1.16 on release and is expected to maintain compatibility with 1.17 when Spigot and other dependencies become available.  
+> Always keep plugins like Rankup up-to-date.  
+> Try to update to the latest version of Minecraft to maintain compatibility.
 ### Where should I start using this plugin?
 > Review the [YAML Questions](#YAML-Questions) and then [follow the step by step configuration example!](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)
 ### What Servers Can I Use With Rankup?
