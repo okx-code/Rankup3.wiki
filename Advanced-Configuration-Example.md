@@ -98,7 +98,7 @@ RankName:
   next: 'nextRank'
   requirements:
     - 'yourRequirementsHere'
-  rankup: #start copying from this part! This note won't impact anything and can be removed. 
+  rankup:
     ranksgui:
       title: "Ranks"
       rows: 3
