@@ -1,3 +1,7 @@
+# ⚠OUTDATED WIKI SINCE 3.11.3⚠
+
+## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+***
 ## Back to Basics
 If you've followed the Configuration Example, you should now know how to make ranks and use the commands in Rankup3.
 You should
