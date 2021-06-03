@@ -1,7 +1,7 @@
 ***
-⚠THIS WIKI IS NO LONGER KEPT UP TO DATE.⚠
+⚠OUTDATED WIKI.⚠
 
-⚠FOR THE UPDATED WIKI, CLICK [__**HERE**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
 ***
 ### [Home](https://github.com/okx-code/Rankup3/wiki)
 
