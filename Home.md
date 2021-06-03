@@ -1,3 +1,7 @@
+***
+# ⚠THIS WIKI IS NO LONGER KEPT UP TO DATE.⚠
+## ⚠FOR THE UPDATED WIKI, CLICK [__**HERE**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+***
 # Welcome!
 Welcome to the Rankup3 wiki created by Okx!
 
