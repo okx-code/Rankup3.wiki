@@ -1,3 +1,7 @@
+# ⚠OUTDATED WIKI SINCE 3.11.3⚠
+
+## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+***
 ## How to specify sub-requirements in placeholders
 
 Requirements that support sub-requirements are used in the format `<requirement> <sub-requirement> <amount>`. In placeholders, sub-requirements are `<requirement>#<sub-requirement>`.
