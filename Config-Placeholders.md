@@ -1,3 +1,7 @@
+# ⚠OUTDATED WIKI SINCE 3.11.3⚠
+
+## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+***
 Where config placeholders can be used, all PlaceholderAPI placeholders can be used too.
 
 | Placeholder | Derived From | Description
