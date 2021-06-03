@@ -1,3 +1,7 @@
+# ⚠OUTDATED WIKI SINCE 3.11.3⚠
+
+## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+***
 # How To `Rankups`  
 ## Each `heading:` in rankups.yml defines a Rankup from the current `rank:` group to the `next:` group which has some `requirements:`.  
 ### These are the **4 required sections** in the rankups.yml file necessary for a Rankup to be considered valid individually.  
