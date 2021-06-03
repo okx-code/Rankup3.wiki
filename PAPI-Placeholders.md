@@ -1,3 +1,7 @@
+# ⚠OUTDATED WIKI SINCE 3.11.3⚠
+
+## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+***
 ## Using PAPI in Requirements
 As mentioned in the **[Configuration Example](https://github.com/okx-code/Rankup3/wiki/Configuration-Example)**, Rankup supports PAPI (PlaceholderAPI) which let's you use placeholders as requirements. It's a lot easier than it sounds, so here's an example. All PAPI placeholders can be found on their **[wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)**.
  
