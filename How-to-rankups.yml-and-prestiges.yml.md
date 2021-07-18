@@ -1,6 +1,6 @@
 # ⚠OUTDATED WIKI SINCE 3.11.3⚠
 
-## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Core-Files/Home.html).⚠
+## ⚠[__**UPDATED WIKI LINK**__](https://okx.sh/rankup/Home.html).⚠
 ***
 # How To `Rankups`  
 ## Each `heading:` in rankups.yml defines a Rankup from the current `rank:` group to the `next:` group which has some `requirements:`.  
