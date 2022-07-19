@@ -1,1 +1,1 @@
-Welcome to the Rankup3 wiki!
+The wiki has been migrated!
