@@ -1,3 +1,3 @@
-# [Support](https://discord.gg/zbkbhBj)/[Issues](https://github.com/okx-code/Rankup3/issues)
-If you have any questions, we urge you to check out the **[FAQ page](https://github.com/okx-code/Rankup3/wiki/FAQ)** on this wiki. Hopefully it will be able to help you out!
+# [Support](https://discord.gg/zbkbhBj) - [Issues](https://github.com/okx-code/Rankup3/issues) - [New Wiki](https://okx.sh/rankup/)
+
 If you prefer live support, then maybe join our **[Discord Server](https://discord.gg/zbkbhBj)** and ask there! Live support is only for Premium users, so **if you haven't bought Rankup3** or compiled it yourself, **then you are not entitled to live support**. Asking never hurts, though!
