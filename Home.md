@@ -1,1 +1,1 @@
-The wiki has been migrated!
+The wiki has been migrated to [here](https://okx.sh/rankup/)!
